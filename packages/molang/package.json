@@ -44,7 +44,7 @@
     "@types/eslint__js": "^9.14.0",
     "@types/jest": "^30.0.0",
     "@types/node": "^26.6.6",
-    "eslint": "^10.15.0",
+    "eslint": "^10.16.0",
     "ts-loader": "^9.6.2",
     "ts-node": "^10.9.1",
     "typescript": "6.0.3",
