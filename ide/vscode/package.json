@@ -21,10 +21,10 @@
     "onCommand:bc-cheat-sheet-behavior-filters",
     "onCommand:bc.errors.open_lastest",
     "onCommand:bc.minecraft.ai.generateInstructions",
-    "onLanguageModelTool:blockception.minecraft.workspaceEntities",
-    "onLanguageModelTool:blockception.minecraft.currentFileDiagnostics",
-    "onLanguageModelTool:blockception.minecraft.scaffoldProjectFiles",
-    "onLanguageModelTool:blockception.minecraft.bedrockContext",
+    "onLanguageModelTool:blockception_minecraft_workspaceEntities",
+    "onLanguageModelTool:blockception_minecraft_currentFileDiagnostics",
+    "onLanguageModelTool:blockception_minecraft_scaffoldProjectFiles",
+    "onLanguageModelTool:blockception_minecraft_bedrockContext",
     "onCommand:bc.mcproject.create",
     "onCommand:bc-create-project-world",
     "onCommand:bc-create-project-behavior-pack",
@@ -217,7 +217,9 @@
     ],
     "languageModelTools": [
       {
-        "name": "blockception.minecraft.workspaceEntities",
+        "name": "blockception_minecraft_workspaceEntities",
+        "displayName": "Bedrock Workspace Resources",
+        "toolReferenceName": "bedrockResources",
         "modelDescription": "Returns resource identifiers (entities, items, blocks, and more) from loaded Minecraft Bedrock workspace project data.",
         "canBeReferencedInPrompt": true,
         "inputSchema": {
@@ -269,7 +271,9 @@
         }
       },
       {
-        "name": "blockception.minecraft.currentFileDiagnostics",
+        "name": "blockception_minecraft_currentFileDiagnostics",
+        "displayName": "Bedrock File Diagnostics",
+        "toolReferenceName": "bedrockDiagnostics",
         "modelDescription": "Returns diagnostics for a file URI or the active editor file in the current workspace.",
         "canBeReferencedInPrompt": true,
         "inputSchema": {
@@ -283,7 +287,9 @@
         }
       },
       {
-        "name": "blockception.minecraft.scaffoldProjectFiles",
+        "name": "blockception_minecraft_scaffoldProjectFiles",
+        "displayName": "Bedrock Scaffold Project Files",
+        "toolReferenceName": "bedrockScaffold",
         "modelDescription": "Scaffolds Minecraft Bedrock project files by running Blockception scaffold commands.",
         "canBeReferencedInPrompt": true,
         "inputSchema": {
@@ -304,8 +310,9 @@
         }
       },
       {
-        "name": "blockception.minecraft.bedrockContext",
+        "name": "blockception_minecraft_bedrockContext",
         "displayName": "Bedrock Context",
+        "toolReferenceName": "bedrockContext",
         "modelDescription": "Returns a consolidated snapshot of the loaded Minecraft Bedrock project: loaded pack names, project namespaces, and lists of entity, block, and item identifiers. Use this to give Copilot project-specific context.",
         "canBeReferencedInPrompt": true,
         "inputSchema": {
