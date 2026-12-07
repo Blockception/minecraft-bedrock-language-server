@@ -33,7 +33,7 @@ export function process(doc: TextDocument): Entity | undefined {
     groups: Defined.create(),
     id: id,
     location: Location.create(uri, content.indexOf(id)),
-    molang: harvestMolang(content, container),
+    molang: harvestMolang(doc, container),
     properties: Object.entries(container.description?.properties ?? {}).map(([name, property]) => {
       return { name, ...property } as EntityProperty;
     }),

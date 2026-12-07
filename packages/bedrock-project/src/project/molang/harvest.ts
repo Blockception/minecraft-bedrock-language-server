@@ -32,15 +32,16 @@ export function harvestMolang(doc: TextDocument, obj: object): MolangSet;
  * @returns
  */
 export function harvestMolang(docOrStr: TextDocument | string, obj?: object): MolangSet {
-  if (typeof docOrStr !== 'string') docOrStr = docOrStr.getText();
+  const uri = typeof docOrStr === 'string' ? undefined : docOrStr.uri;
+  const text = typeof docOrStr === 'string' ? docOrStr : docOrStr.getText();
 
-  const objSet = obj ?? JSON.parse(docOrStr);
+  const objSet = obj ?? JSON.parse(text);
   const set = new MolangSet();
   try {
-    set.harvest(objSet, docOrStr);
+    set.harvest(objSet, text);
   } catch (err) {
     console.warn(
-      'received an error during molang parsing during harvesting of molang data, skipping report to let it be handled by the diagnoser',
+      `received an error during molang parsing during harvesting of molang data${uri ? ` in ${uri}` : ''}, skipping report to let it be handled by the diagnoser`,
       err,
     );
   } finally {

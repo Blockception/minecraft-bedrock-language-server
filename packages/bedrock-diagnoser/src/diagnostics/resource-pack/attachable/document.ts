@@ -39,7 +39,7 @@ export function diagnose_attachable_document(diag: DocumentDiagnosticsBuilder): 
 
   if (!attachableGathered) return;
   if (!attachableGathered.molang) {
-    attachableGathered.molang = harvestMolang(diagnoser.document.getText(), attachable);
+    attachableGathered.molang = harvestMolang(diagnoser.document, attachable);
     getUsingResources(attachableGathered.molang, attachable['minecraft:attachable'].description, diagnoser.document);
   }
 

@@ -25,7 +25,7 @@ export function process(doc: TextDocument): Entity | undefined {
   const out: Entity = {
     id: id,
     location: Location.create(uri, content.indexOf(id)),
-    molang: harvestMolang(content, description),
+    molang: harvestMolang(doc, description),
     animations: References.wrap(
       description.animation_controllers
         ?.flatMap((item) => (typeof item === 'string' ? item : Object.getOwnPropertyNames(item)[0]))

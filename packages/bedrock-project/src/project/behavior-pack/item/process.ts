@@ -24,7 +24,7 @@ export function process(doc: TextDocument): Item | undefined {
     id: id,
     isFood: typeof container.components['minecraft:food'] === 'object' ? true : false,
     location: Location.create(uri, content.indexOf(id)),
-    molang: harvestMolang(content, container),
+    molang: harvestMolang(doc, container),
     documentation: Documentation.getDoc(
       doc,
       () => `BP Item: ${id} ${container.description.category ? 'category: ' + container.description.category : ''}`,

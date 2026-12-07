@@ -22,7 +22,7 @@ export function process(doc: TextDocument): AnimationController[] | undefined {
       const item: AnimationController = {
         id: id,
         location: Location.create(uri, content.indexOf(id)),
-        molang: harvestMolang(content, controller),
+        molang: harvestMolang(doc, controller),
         documentation: Documentation.getDoc(doc, () => `RP Animation Controller: '${id}'`),
         animations: References.create(),
         particles: References.create(),

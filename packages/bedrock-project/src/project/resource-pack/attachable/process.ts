@@ -26,7 +26,7 @@ export function process(doc: TextDocument): Attachable | undefined {
   const out: Attachable = {
     id: id,
     location: Location.create(uri, content.indexOf(id)),
-    molang: harvestMolang(content, container),
+    molang: harvestMolang(doc, container),
     animations: References.wrap(description.animation_controllers, undefined),
     documentation: Documentation.getDoc(doc, () => `Attachable Item: ${id}`),
   };

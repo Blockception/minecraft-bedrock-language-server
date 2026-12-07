@@ -77,7 +77,7 @@ export function process(doc: TextDocument): RenderController[] | undefined {
   const content = doc.getText();
 
   return Object.entries(imp.render_controllers).map(([id, controller]) => {
-    const molangSet = harvestMolang(content, controller);
+    const molangSet = harvestMolang(doc, controller);
     
     // Extract and add array definitions to the molang set
     extractArrayDefinitions(controller, content, molangSet);

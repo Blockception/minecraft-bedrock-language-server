@@ -26,7 +26,7 @@ export function process(doc: TextDocument): Block | undefined {
     id: id,
     documentation: Documentation.getDoc(doc, () => `BP Block: ${id}`),
     location: Location.create(uri, content.indexOf(id)),
-    molang: harvestMolang(content, container),
+    molang: harvestMolang(doc, container),
     states: Object.entries(container.description.properties ?? {})
       .map(([prop, values]) => BlockState.create(prop, values))
       .filter((b) => b !== undefined),

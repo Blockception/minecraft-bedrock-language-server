@@ -43,7 +43,7 @@ export function diagnose_entity_document(diag: DocumentDiagnosticsBuilder): void
 
   if (!entityGathered) return;
   if (!entityGathered.molang) {
-    entityGathered.molang = harvestMolang(diagnoser.document.getText(), entity);
+    entityGathered.molang = harvestMolang(diagnoser.document, entity);
     getUsingResources(entityGathered.molang, entity['minecraft:client_entity'].description, diagnoser.document);
   }
 

@@ -25,7 +25,7 @@ export function process(doc: TextDocument): Animation[] | undefined {
     const item: Animation = {
       id: id,
       location: Location.create(uri, content.indexOf(id)),
-      molang: harvestMolang(content, anim),
+      molang: harvestMolang(doc, anim),
       documentation: Documentation.getDoc(
         doc,
         () => `RP Animation: '${id}', loop: ${anim.loop ?? false}, length: ${anim.animation_length ?? 'unknown'}`,

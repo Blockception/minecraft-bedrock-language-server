@@ -93,9 +93,11 @@ export class MolangSet {
         if (isMolang(value)) {
           this.add(OffsetWord.create(value, originalText.indexOf(value)));
         }
-      } else if (typeof value === 'object') {
+      } else if (typeof value === 'object' && value !== null) {
         if (Array.isArray(value)) {
-          value.forEach((v) => this.harvest(v, originalText));
+          value.forEach((v) => {
+            if (v !== null && v !== undefined) this.harvest(v, originalText);
+          });
         } else {
           this.harvest(value, originalText);
         }

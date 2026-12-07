@@ -20,7 +20,7 @@ export function process(doc: TextDocument): Animation[] | undefined {
       return {
         id: id,
         location: Location.create(uri, content.indexOf(id)),
-        molang: harvestMolang(content, anim),
+        molang: harvestMolang(doc, anim),
         documentation: Documentation.getDoc(
           doc,
           () => `BP Animation: \`${id}\`, loop: ${anim.loop ?? false}, length: ${anim.animation_length ?? 'unknown'}`,

@@ -27,7 +27,7 @@ export function process(doc: TextDocument): AnimationController[] | undefined {
         documentation: Documentation.getDoc(doc, () => `BP Animation Controller: ${id}`),
         events: Using.create(),
         location: Location.create(uri, content.indexOf(id)),
-        molang: harvestMolang(content, controller),
+        molang: harvestMolang(doc, controller),
       };
 
       Object.values(controller.states).forEach((state) => {

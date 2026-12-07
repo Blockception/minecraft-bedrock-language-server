@@ -70,7 +70,7 @@ export class JsonSchemas {
     return (items as Diagnostic[])
       .filter((item) => !syntaxErrors.includes(key(item)))
       .filter((item) => typeof item.code !== 'number' || item.code < firstNonSchemaCode)
-      .map((item) => ({ ...item, code: 'json.schema', source: 'mc-schema' }));
+      .map((item) => ({ ...item, code: `json.schema.${item.code ?? "unknown"}`, source: 'mc', codeDescription: { href: `https://github.com/Blockception/Minecraft-Error-Codes/blob/main/json/schema.md#code${item.code ?? "unknown"}` } }));
   }
 
   complete(document: TextDocument, position: Position) {

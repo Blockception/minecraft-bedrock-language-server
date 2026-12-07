@@ -29,7 +29,7 @@ export function diagnose_entity_document(diag: DocumentDiagnosticsBuilder): void
 
   const container = entity['minecraft:entity'];
   const identifier = container.description.identifier;
-  const molangData = harvestMolang(diagnoser.document.getText(), container);
+  const molangData = harvestMolang(diagnoser.document, container);
   //check components
   const context: Context<Internal.BehaviorPack.Entity> = {
     source: entity,
