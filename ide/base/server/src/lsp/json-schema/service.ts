@@ -45,7 +45,18 @@ export class JsonSchemaService extends BaseService implements IService {
     try {
       const items = await this._schemas!.validate(document);
 
-      return items.filter((item) => !disabled.lineLevel.get(item.range.start.line)?.has('json.schema'));
+      // Besides `json.schema` for all of them, each code can be turned off on its own
+      return items.filter((item) => {
+        const code = String(item.code);
+        const line = disabled.lineLevel.get(item.range.start.line);
+
+        return (
+          project.attributes[`diagnostic.disable.${code}`] !== 'true' &&
+          !disabled.fileLevel.has(code) &&
+          !line?.has(code) &&
+          !line?.has('json.schema')
+        );
+      });
     } catch (error) {
       this.logger.recordError(error, document.uri);
       return [];
