@@ -35,7 +35,7 @@ This vscode plugin responds to the following settings/attributes:
 
 ## Configuring JSON schema validation
 
-JSON files are checked against the Minecraft JSON schemas by the language server. Which schema a file gets depends on its name and folder, see [JSON Validation](../Json%20Validation.md). Schema warnings use the code `json.schema`.
+JSON files are checked against the Minecraft JSON schemas by the language server. Which schema a file gets depends on its name and folder, see [JSON Validation](../Json%20Validation.md). Schema warnings use codes starting with `json.schema.`, such as `json.schema.unknown`. Turning off `json.schema` covers all of them.
 
 ### Templating sources
 

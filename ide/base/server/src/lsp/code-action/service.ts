@@ -79,7 +79,7 @@ export class CodeActionService extends BaseService implements IService {
     if (builder.context.token.isCancellationRequested) return;
 
     attributes(builder, diag);
-    if (diag.code === 'json.schema') jsonSchema(builder, diag);
+    if (String(diag.code).startsWith('json.schema.')) jsonSchema(builder, diag);
 
     const code = diag.code ?? '';
     if (typeof code === 'number') return;

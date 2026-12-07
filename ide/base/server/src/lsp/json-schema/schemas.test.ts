@@ -42,7 +42,7 @@ describe('JsonSchemas', () => {
     const items = await schemas.validate(document('{ "format_version": 1 }'));
 
     expect(items).toHaveLength(1);
-    expect(items[0]).toMatchObject({ code: 'json.schema', source: 'mc' });
+    expect(items[0]).toMatchObject({ code: expect.stringMatching(/^json\.schema\./), source: 'mc' });
   });
 
   test('uses the local copy of an online $schema', async () => {
