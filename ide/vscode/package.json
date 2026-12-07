@@ -162,7 +162,7 @@
             "scope": "resource",
             "default": true,
             "type": "boolean",
-            "description": "Requires restart: Turns on or off the diagnostics for json files"
+            "description": "Requires restart: Turns on or off the diagnostics for json files, including JSON schema validation"
           },
           "BC-MC.Diagnostics.Mcfunctions": {
             "scope": "resource",

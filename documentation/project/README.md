@@ -19,15 +19,17 @@ The `.mcattributes` file stores project settings and attributes.
 
 **Key features:**
 - Enable/disable diagnostics for different file types
+- Configure JSON schema validation, e.g. for templating sources
 - Configure Education Edition support
 - Set template preferences
 - Override default plugin settings
 
 **Example:**
 ```ini
-diagnose=true
-diagnose.mcfunctions=true
+diagnostic.enable=true
+diagnostic.mcfunction=true
 education.enable=false
+schema.disable.**/generated/**=true
 ```
 
 ### [MCDefinitions](./MCDefinitions.md)
@@ -60,6 +62,7 @@ The `.mcignore` file uses glob patterns to exclude files and folders from the pr
 - Exclude template files
 - Ignore test data
 - Skip auto-generated files
+- Skip diagnostics and JSON schema validation for matched files
 - Support for negation patterns
 
 **Example:**

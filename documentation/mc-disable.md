@@ -13,6 +13,15 @@ Add a comment at the top of your file to disable a diagnostic for the entire fil
 // mc-disable minecraft.objective.missing, minecraft.tag.missing
 ```
 
+This works in JSON files too, for example to silence JSON schema warnings:
+
+```jsonc
+// mc-disable json.schema
+{
+  "format_version": "1.21.0"
+}
+```
+
 You can disable multiple codes:
 - On separate lines
 - On the same line, separated by commas

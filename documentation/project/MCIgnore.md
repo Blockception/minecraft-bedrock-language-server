@@ -24,4 +24,6 @@ Files matching an `.mcignore` pattern are skipped by diagnostics entirely (Molan
 packs/data/jsonte/*.json
 ```
 
+Ignored files are not checked against the JSON schemas either, but still get schema completion and hover. To turn schema validation off for a pattern without excluding the files from the project, use `schema.disable.<glob>=true` in [`.mcattributes`](MCAttributes.md#configuring-json-schema-validation).
+
 See [`.mcattributes`](MCAttributes.md) for disabling diagnostics by file extension instead of by path pattern.
