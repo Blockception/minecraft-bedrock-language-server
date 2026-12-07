@@ -290,9 +290,7 @@ const component_test: Record<string, ComponentCheck<Internal.BehaviorPack.Entity
     minecraft_diagnose_filters(component.filters, diagnoser);
   },
   'minecraft:behavior.pickup_items': (name, component, context, diagnoser) => {
-    component?.excluded_items?.forEach((item: string) => {
-      behaviorpack_item_diagnose(minecraft_get_item(item, diagnoser.document), diagnoser);
-    });
+    component?.excluded_items?.forEach((item: unknown) => diagnose_item_descriptor(item, diagnoser));
   },
   'minecraft:behavior.place_block': (name, component, context, diagnoser) => {
     minecraft_diagnose_filters(component.can_place, diagnoser);
@@ -730,12 +728,7 @@ const component_test: Record<string, ComponentCheck<Internal.BehaviorPack.Entity
     });
   },
   'minecraft:equip_item': (name, component, context, diagnoser) => {
-    component.excluded_items?.forEach((item: string | { item: string }) => {
-      behaviorpack_item_diagnose(
-        minecraft_get_item(typeof item == 'string' ? item : item.item, diagnoser.document),
-        diagnoser,
-      );
-    });
+    component.excluded_items?.forEach((item: unknown) => diagnose_item_descriptor(item, diagnoser));
   },
   'minecraft:equippable': (name, component, context, diagnoser) => {
     component.slots?.forEach((slot: any) => {
@@ -1137,6 +1130,17 @@ function diagnose_event_trigger(
       diagnoser.context.getProjectData().projectData.behaviorPacks.entities.get(entityId)?.events,
       diagnoser,
     );
+  }
+}
+
+/** Diagnoses an item descriptor, which is either an identifier string or an object with a (possibly nested) `item`
+ * property. Descriptors that only match on tags are skipped. */
+function diagnose_item_descriptor(descriptor: unknown, diagnoser: DocumentDiagnosticsBuilder) {
+  while (typeof descriptor == 'object' && descriptor !== null) {
+    descriptor = (descriptor as { item?: unknown }).item;
+  }
+  if (typeof descriptor == 'string') {
+    behaviorpack_item_diagnose(minecraft_get_item(descriptor, diagnoser.document), diagnoser);
   }
 }
 
