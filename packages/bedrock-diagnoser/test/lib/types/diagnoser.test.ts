@@ -2,7 +2,7 @@ import * as path from 'path';
 import { MinecraftData, ProjectData, TextDocument } from 'bc-minecraft-bedrock-project';
 import { Manifest } from 'bc-minecraft-bedrock-project/src/internal/types';
 import { MCIgnore, MCProject } from 'bc-minecraft-project';
-import { Diagnoser, DiagnoserContext, ManagedDiagnosticsBuilder } from '../../../src/types';
+import { Diagnoser, DiagnoserContext, DiagnosticsBuilder } from '../../../src/types';
 
 /** Build a minimal DiagnoserContext for pack-cache tests */
 function makeContext(options: { files: string[]; projectData: ProjectData }): DiagnoserContext {
@@ -11,7 +11,7 @@ function makeContext(options: { files: string[]; projectData: ProjectData }): Di
     getDocument: (uri: string): TextDocument | undefined => ({ uri, getText: () => '' } as TextDocument),
     getFiles: (_folder, _patterns, _ignores): string[] => options.files,
     getProjectData: () => minecraftData,
-    getDiagnoser: (_doc, _project): ManagedDiagnosticsBuilder | undefined => undefined,
+    getDiagnoser: (_doc, _project): DiagnosticsBuilder | undefined => undefined,
   };
 }
 

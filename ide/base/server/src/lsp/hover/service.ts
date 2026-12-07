@@ -2,6 +2,7 @@ import { Languages } from '@blockception/ide-shared';
 import { CancellationToken, Connection, Hover, HoverParams, WorkDoneProgressReporter } from 'vscode-languageserver';
 import { Context } from '../context/context';
 import { ExtensionContext } from '../extension';
+import { JsonSchemaService } from '../json-schema/service';
 import { IExtendedLogger } from '../logger/logger';
 import { BaseService } from '../services/base';
 import { CapabilityBuilder } from '../services/capabilities';
@@ -15,7 +16,11 @@ import * as Molang from './minecraft/molang';
 export class HoverService extends BaseService implements IService {
   name: string = 'hover';
 
-  constructor(logger: IExtendedLogger, extension: ExtensionContext) {
+  constructor(
+    logger: IExtendedLogger,
+    extension: ExtensionContext,
+    private readonly _jsonSchemas?: JsonSchemaService,
+  ) {
     super(logger.withPrefix('[hover]'), extension);
   }
 
@@ -49,7 +54,7 @@ export class HoverService extends BaseService implements IService {
 
       case Languages.JsonCIdentifier:
       case Languages.JsonIdentifier:
-        return Json.provideHover(context);
+        return Json.provideHover(context) ?? this._jsonSchemas?.hover(document, params.position);
 
       case Languages.McMolangIdentifier:
         return Molang.provideHover(context);

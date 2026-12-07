@@ -2,7 +2,7 @@ import { DocumentLocation } from 'bc-minecraft-bedrock-shared';
 import {
   DiagnosticsBuilderContent,
   DiagnosticSeverity,
-  ManagedDiagnosticsBuilder,
+  DiagnosticsBuilder,
 } from 'bc-minecraft-bedrock-diagnoser';
 import { MCProject } from 'bc-minecraft-project';
 import * as vscode from 'vscode-languageserver';
@@ -19,7 +19,7 @@ interface DisabledCodes {
   lineLevel: Map<number, Set<string>>; // Codes disabled for specific lines (line number -> codes)
 }
 
-function parseDisabledCodes(doc: TextDocument): DisabledCodes {
+export function parseDisabledCodes(doc: Pick<TextDocument, 'getText' | 'positionAt'>): DisabledCodes {
   const result: DisabledCodes = {
     fileLevel: new Set(),
     lineLevel: new Map(),
@@ -52,12 +52,11 @@ function parseDisabledCodes(doc: TextDocument): DisabledCodes {
   return result;
 }
 
-export class InternalDiagnoser implements ManagedDiagnosticsBuilder<TextDocument> {
+export class InternalDiagnoser implements DiagnosticsBuilder<TextDocument> {
   public doc: TextDocument;
   public items: Diagnostic[];
   public context: DiagnosticsBuilderContent<TextDocument>;
   public project: MCProject;
-  public done: () => void;
   private disabledCodes: DisabledCodes;
 
   /**@inheritdoc*/
@@ -65,14 +64,12 @@ export class InternalDiagnoser implements ManagedDiagnosticsBuilder<TextDocument
     doc: TextDocument,
     project: MCProject,
     context: DiagnosticsBuilderContent<TextDocument>,
-    doneFN: (e: InternalDiagnoser) => void,
   ) {
     this.doc = doc;
     this.items = [];
 
     this.project = project;
     this.context = context;
-    this.done = () => doneFN(this);
     
     // Parse disabled codes from document
     this.disabledCodes = parseDisabledCodes(doc);

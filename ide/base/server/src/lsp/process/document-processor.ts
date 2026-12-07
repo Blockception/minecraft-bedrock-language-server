@@ -1,3 +1,4 @@
+import { Languages } from '@blockception/ide-shared';
 import {
   Connection,
   CreateFilesParams,
@@ -15,9 +16,13 @@ import { IExtendedLogger } from '../logger/logger';
 import { BaseService } from '../services/base';
 import { IService } from '../services/service';
 
+/** Time to wait after the last change before diagnosing */
+const changeDelay = 200;
+
 export class DocumentProcessor extends BaseService implements IService {
   name: string = 'document processor';
   private _diagnoser: DiagnoserService;
+  private _pending = new Map<string, NodeJS.Timeout>();
 
   constructor(logger: IExtendedLogger, extension: ExtensionContext, diagnoser: DiagnoserService) {
     super(logger.withPrefix('[doc pros]'), extension);
@@ -29,6 +34,24 @@ export class DocumentProcessor extends BaseService implements IService {
     const { documents } = this.extension;
     documents.onDidOpen(this.onDocumentChanged.bind(this));
     documents.onDidSave(this.onDocumentChanged.bind(this));
+    documents.onDidChangeContent(this.onContentChanged.bind(this));
+    documents.onDidClose((e) => clearTimeout(this._pending.get(e.document.uri)));
+  }
+
+  /** JSON is also diagnosed while typing, the project data is only updated on open and save */
+  private onContentChanged({ document }: TextDocumentChangeEvent<TextDocument>) {
+    const { uri, languageId } = document;
+    if (languageId !== Languages.JsonIdentifier && languageId !== Languages.JsonCIdentifier) return;
+
+    clearTimeout(this._pending.get(uri));
+    this._pending.set(
+      uri,
+      setTimeout(() => {
+        this._pending.delete(uri);
+        const doc = this.extension.documents.get(uri);
+        if (doc) this.diagnose(doc)?.catch((error) => this.logger.recordError(error, uri));
+      }, changeDelay),
+    );
   }
 
   setupHandlers(connection: Connection): void {

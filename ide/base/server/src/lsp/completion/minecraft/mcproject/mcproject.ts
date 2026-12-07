@@ -57,6 +57,18 @@ function provideAttributes(context: Context<CompletionContext>) {
     insertText: 'diagnostic.json=',
   });
   builder.add({
+    label: 'schema.enable',
+    documentation: 'Disable or enable JSON schema validation, completion and hover for this project',
+    kind: CompletionItemKind.Property,
+    insertText: 'schema.enable=',
+  });
+  builder.add({
+    label: 'schema.disable.',
+    documentation: 'Disable JSON schema validation for a glob pattern, e.g. schema.disable.**/generated/**=true',
+    kind: CompletionItemKind.Property,
+    insertText: 'schema.disable.',
+  });
+  builder.add({
     label: 'diagnostic.lang',
     documentation: 'Disable or enable diagnostics for language in this project',
     kind: CompletionItemKind.Property,

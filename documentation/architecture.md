@@ -161,13 +161,10 @@ DocumentProcessor.onDocumentChanged(e)
                 └── world         ──► WorldPack.diagnose_document(diagnoser)
                           │
                           ▼
-                    diagnoser.done()
+                    returns the InternalDiagnoser with its items
                           │
                           ▼
-                    InternalContext fires onDiagnosingFinished
-                          │
-                          ▼
-                    DiagnoserService.set(doc, diagnostics)
+                    DiagnoserService adds JsonSchemaService.validate(doc)
                           │
                           ▼
                     connection.sendDiagnostics({ uri, diagnostics })

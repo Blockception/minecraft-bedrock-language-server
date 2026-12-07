@@ -4,7 +4,7 @@ import { MCAttributes, MCDefinition, MCIgnore, MCLint, MCProject } from 'bc-mine
 import { readFileSync } from 'fs';
 import path from 'path';
 import { TextDocument } from 'vscode-languageserver-textdocument';
-import { Diagnoser, DiagnoserContext, DiagnosticsBuilderContent, ManagedDiagnosticsBuilder } from '../../src';
+import { Diagnoser, DiagnoserContext, DiagnosticsBuilderContent, DiagnosticsBuilder } from '../../src';
 import { TestDocumentDiagnoser } from '../diagnoser';
 
 class DocumentManager implements Documents<TextDocument> {
@@ -34,7 +34,7 @@ class TestContext implements DiagnosticsBuilderContent<TextDocument>, DiagnoserC
   getProjectData(): MinecraftData {
     return new MinecraftData(this.projectData);
   }
-  getDiagnoser(doc: TextDocument, project: MCProject): ManagedDiagnosticsBuilder<TextDocument> | undefined {
+  getDiagnoser(doc: TextDocument, project: MCProject): DiagnosticsBuilder<TextDocument> | undefined {
     const diagnoser = new TestDocumentDiagnoser(doc, this, project);
     this.diagnosers.push(diagnoser);
     return diagnoser;
