@@ -3,6 +3,10 @@ import * as path from 'path';
 
 type LanguageModelToolContribution = {
   name: string;
+  displayName?: string;
+  modelDescription?: string;
+  toolReferenceName?: string;
+  canBeReferencedInPrompt?: boolean;
 };
 
 type ExtensionManifest = {
@@ -26,14 +30,29 @@ describe('language model tools manifest', () => {
 
     expect(toolNames).toEqual(
       expect.arrayContaining([
-        'blockception.minecraft.workspaceEntities',
-        'blockception.minecraft.currentFileDiagnostics',
-        'blockception.minecraft.scaffoldProjectFiles',
+        'blockception_minecraft_workspaceEntities',
+        'blockception_minecraft_currentFileDiagnostics',
+        'blockception_minecraft_scaffoldProjectFiles',
       ]),
     );
 
     for (const toolName of toolNames) {
       expect(activationEvents).toContain(`onLanguageModelTool:${toolName}`);
+    }
+  });
+
+  // Mirrors the checks VS Code runs before it accepts a contributed tool
+  it('declares tools that VS Code accepts', () => {
+    const tools = readManifest().contributes?.languageModelTools ?? [];
+
+    for (const tool of tools) {
+      expect(tool.name).toMatch(/^[\w-]+$/);
+      expect(tool.displayName).toBeTruthy();
+      expect(tool.modelDescription).toBeTruthy();
+
+      if (tool.canBeReferencedInPrompt) {
+        expect(tool.toolReferenceName).toBeTruthy();
+      }
     }
   });
 });

@@ -26,10 +26,10 @@ type ScaffoldToolInput = {
 };
 
 const ToolNames = {
-  workspaceEntities: 'blockception.minecraft.workspaceEntities',
-  currentFileDiagnostics: 'blockception.minecraft.currentFileDiagnostics',
-  scaffoldProjectFiles: 'blockception.minecraft.scaffoldProjectFiles',
-  bedrockContext: 'blockception.minecraft.bedrockContext',
+  workspaceEntities: 'blockception_minecraft_workspaceEntities',
+  currentFileDiagnostics: 'blockception_minecraft_currentFileDiagnostics',
+  scaffoldProjectFiles: 'blockception_minecraft_scaffoldProjectFiles',
+  bedrockContext: 'blockception_minecraft_bedrockContext',
 } as const;
 
 const AllowedScaffoldCommands = new Set<string>([Commands.MCProject.Create]);
