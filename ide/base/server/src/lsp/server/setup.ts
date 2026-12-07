@@ -12,9 +12,11 @@ import { DocumentManager, IDocumentManager } from '../documents/manager';
 import { ExtensionContext } from '../extension';
 import { FoldingService } from '../folding/service';
 import { FormatService } from '../format/service';
+import { HoverService } from '../hover/service';
 import { InlayHintService } from '../inlay-hints/service';
 import { InlineCompletionService } from '../inline-completion/service';
 import { InlineValueService } from '../inline-values/service';
+import { JsonSchemaService } from '../json-schema/service';
 import { LanguageModelToolService } from '../language-model-tools/service';
 import { ExtendedLogger } from '../logger/logger';
 import { DocumentProcessor, PackProcessor, WorkspaceProcessor } from '../process';
@@ -41,7 +43,8 @@ export function setupServer(config: LSPConfig) {
   extension.documents = documents;
   extension.database = database;
 
-  const diagnoserService = new DiagnoserService(logger, extension, documents);
+  const jsonSchemaService = new JsonSchemaService(logger, extension);
+  const diagnoserService = new DiagnoserService(logger, extension, documents, jsonSchemaService);
   const documentProcessor = new DocumentProcessor(logger, extension, diagnoserService);
   const packProcessor = new PackProcessor(logger, extension, documentProcessor);
   const workspaceProcessor = new WorkspaceProcessor(logger, extension, packProcessor);
@@ -51,6 +54,7 @@ export function setupServer(config: LSPConfig) {
     .add(new ConfigurationService(logger, extension), documents, database)
     // Non Essentials
     .add(
+      jsonSchemaService,
       diagnoserService,
       documentProcessor,
       packProcessor,
@@ -59,12 +63,13 @@ export function setupServer(config: LSPConfig) {
       new CodeLensService(logger, extension),
       new CommandService(logger, extension),
       new DataSetService(logger, extension),
-      new CompletionService(logger, extension),
+      new CompletionService(logger, extension, jsonSchemaService),
       new DefinitionService(logger, extension),
       new DocumentHighlightService(logger, extension),
       new DocumentSymbolService(logger, extension),
       new FoldingService(logger, extension),
       new FormatService(logger, extension),
+      new HoverService(logger, extension, jsonSchemaService),
       new InlayHintService(logger, extension),
       new InlineCompletionService(logger, extension),
       new ImplementationService(logger, extension),

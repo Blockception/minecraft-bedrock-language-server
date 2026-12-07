@@ -26,9 +26,54 @@ This vscode plugin responds to the following settings/attributes:
 | `diagnostic.objective`          | Disable or enable diagnostics for objectives in this project                   |
 | `diagnostic.tags`               | Disable or enable diagnostics for tags in this project                         |
 | `diagnostic.disable.<code>`     | Set to `true` to disable a specific diagnostic code project-wide (e.g. `diagnostic.disable.behaviorpack.entity.missing=true`) |
+| `schema.enable`                 | Disable or enable JSON schema validation, completion and hover for this project |
+| `schema.<extension>`            | Disable or enable JSON schema validation, completion and hover per extension (e.g. `schema.templ=true`). On by default for `json`, `jsonc` and `json5`, off for any other extension |
+| `schema.disable.<glob>`         | Set to `true` to disable JSON schema validation (not completion or hover) for files matching the glob pattern (e.g. `schema.disable.**/generated/**=true`) |
 | `completion.json`               | Disable or enable JSON completion in this project                              |
 | `completion.lang.comments`      | Disable or enable lang file comment completion in this project                 |
 | `completion.lang.dynamic`       | Disable or enable dynamic lang file completion in this project                 |
+
+## Configuring JSON schema validation
+
+JSON files are checked against the Minecraft JSON schemas by the language server. Which schema a file gets depends on its name and folder, see [JSON Validation](../Json%20Validation.md). Schema warnings use the code `json.schema`.
+
+### Templating sources
+
+Files with other extensions, such as `.templ`, `.modl` or `.jsonte`, get no schema support unless you turn it on. VS Code also has to open them as JSON, so add both:
+
+```ini
+## .mcattributes
+schema.templ=true
+```
+
+```json
+// .vscode/settings.json
+{ "files.associations": { "*.templ": "jsonc" } }
+```
+
+### Turning validation off
+
+| To turn off                                         | Use                                                              | Completion and hover |
+| --------------------------------------------------- | ---------------------------------------------------------------- | -------------------- |
+| Everything schema related in the project            | `schema.enable=false`                                            | Off                  |
+| Everything schema related for one extension         | `schema.<extension>=false`                                       | Off                  |
+| Validation for files matching a glob pattern        | `schema.disable.<glob>=true`                                     | Kept                 |
+| Validation for files or folders                     | A pattern in [`.mcignore`](MCIgnore.md)                          | Kept                 |
+| All diagnostics for an extension, schema included  | `diagnostic.<extension>=false` (e.g. `diagnostic.json=false`)  | Kept                 |
+| All diagnostics, schema included                    | `diagnostic.enable=false`, or the `BC-MC.Diagnostics.Enable` / `BC-MC.Diagnostics.Json` setting | Kept |
+| Schema warnings in the whole project                | `diagnostic.disable.json.schema=true`                            | Kept                 |
+| Schema warnings in one file or on one line          | `// mc-disable json.schema` or `// mc-disable-next-line json.schema`, see [mc-disable](../mc-disable.md) | Kept |
+
+The quick fixes on a schema warning add a `schema.disable` line for you, for the file's extension or its folder:
+
+```ini
+schema.disable.**/*.templ=true
+schema.disable.**/behavior_pack/entities/**=true
+```
+
+Glob patterns are matched against the full path of the file, so `**/` at the start matches any parent folder. A pattern can't contain `#` or `=`, because those start a comment or the value in `.mcattributes`.
+
+Changes to `.mcattributes` and `.mcignore` take effect when the file is saved.
 
 ## Disabling diagnostics (including Molang) for templating file extensions
 

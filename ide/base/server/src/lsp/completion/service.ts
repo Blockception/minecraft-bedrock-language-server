@@ -11,6 +11,7 @@ import { ErrorCodes } from '../../constants';
 import { getFilename } from '../../util';
 import { Context } from '../context/context';
 import { ExtensionContext } from '../extension';
+import { JsonSchemaService } from '../json-schema/service';
 import { IExtendedLogger } from '../logger/logger';
 import { BaseService } from '../services/base';
 import { CapabilityBuilder } from '../services/capabilities';
@@ -24,7 +25,11 @@ const triggerCharacters = ' abcdefghijklmnopqrstuvwxyz[]{}:.@=+-*/\\|!#$%^&*()<>
 export class CompletionService extends BaseService implements IService {
   readonly name: string = 'completion';
 
-  constructor(logger: IExtendedLogger, extension: ExtensionContext) {
+  constructor(
+    logger: IExtendedLogger,
+    extension: ExtensionContext,
+    private readonly _jsonSchemas?: JsonSchemaService,
+  ) {
     super(logger.withPrefix('[completion]'), extension);
   }
 
@@ -48,11 +53,11 @@ export class CompletionService extends BaseService implements IService {
     return params;
   }
 
-  onCompletion(
+  async onCompletion(
     params: CompletionParams,
     token: CancellationToken,
     workDoneProgress: WorkDoneProgressReporter,
-  ): ResponseError<void> | CompletionItem[] | CompletionList | undefined | null {
+  ): Promise<ResponseError<void> | CompletionItem[] | CompletionList | undefined | null> {
     const filename = getFilename(params.textDocument.uri);
 
     try {
@@ -80,7 +85,10 @@ export class CompletionService extends BaseService implements IService {
 
       return {
         isIncomplete: false,
-        items: removeDuplicate(context.builder.getItems()),
+        items: removeDuplicate([
+          ...context.builder.getItems(),
+          ...((await this._jsonSchemas?.complete(document, pos)) ?? []),
+        ]),
       };
     } catch (err: any) {
       const code = ErrorCodes.CompletionService + (err.code ?? 0);

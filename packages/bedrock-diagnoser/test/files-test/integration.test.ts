@@ -1,6 +1,6 @@
 import { MinecraftData, ProjectData, TextDocument } from 'bc-minecraft-bedrock-project';
 import { MCIgnore, MCProject } from 'bc-minecraft-project';
-import { Diagnoser, DiagnoserContext, ManagedDiagnosticsBuilder } from '../../src';
+import { Diagnoser, DiagnoserContext, DiagnosticsBuilder } from '../../src';
 import { TestDocumentDiagnoser } from '../diagnoser';
 
 // ---------------------------------------------------------------------------
@@ -134,7 +134,7 @@ class InMemoryContext implements DiagnoserContext<TextDocument> {
     return this._data;
   }
 
-  getDiagnoser(doc: TextDocument, project: MCProject): ManagedDiagnosticsBuilder<TextDocument> | undefined {
+  getDiagnoser(doc: TextDocument, project: MCProject): DiagnosticsBuilder<TextDocument> | undefined {
     const d = new TestDocumentDiagnoser(doc, this, project);
     this.diagnosers.push(d);
     return d;
@@ -212,10 +212,11 @@ describe('Integration – multi-pack workspace diagnostic pipeline', () => {
     it('RP entity file emits no behaviorpack.entities.missing error when BP entity exists', () => {
       const { context, diagnoser } = buildWorkspace();
 
-      diagnoser.process(RP_ENTITY_URI);
+      const result = diagnoser.process(RP_ENTITY_URI);
 
       const rpDiag = context.diagnosers.find((d) => d.document.uri === RP_ENTITY_URI);
       expect(rpDiag).toBeDefined();
+      expect(result).toBe(rpDiag);
       const missingErrors = rpDiag!.items.filter((i) => i.code === 'behaviorpack.entities.missing');
       expect(missingErrors).toHaveLength(0);
     });

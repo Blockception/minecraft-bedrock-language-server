@@ -5,6 +5,8 @@ random character can be placed there. Version specific json validation is automa
 Then that version hasn't been supported yet. You can request one as an issue. If a json validation is missing, then post an issue. And one will be made in the future unless a good
 reason why not has been given.
 
+The language server does this validation, together with schema completion and hover. It can be configured per project, for example to turn it on for templating sources such as `.templ` or off for generated files. See [Configuring JSON schema validation](project/MCAttributes.md#configuring-json-schema-validation).
+
 - [Json Validation](#json-validation)
   - [General](#general)
   - [World](#world)

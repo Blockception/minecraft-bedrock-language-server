@@ -17,6 +17,7 @@ import { CodeActionBuilder } from './builder';
 import { CodeActionContext } from './context';
 import { fuzzyMatch } from './fuzzy';
 import { attributes } from './types';
+import { jsonSchema } from './types/json-schema';
 
 import * as BehaviorPack from './minecraft/behavior-pack/main';
 import * as Minecraft from './minecraft/code-actions';
@@ -78,6 +79,7 @@ export class CodeActionService extends BaseService implements IService {
     if (builder.context.token.isCancellationRequested) return;
 
     attributes(builder, diag);
+    if (diag.code === 'json.schema') jsonSchema(builder, diag);
 
     const code = diag.code ?? '';
     if (typeof code === 'number') return;

@@ -1,7 +1,6 @@
 import { DiagnoserContext } from 'bc-minecraft-bedrock-diagnoser';
 import { MinecraftData, ProjectData } from 'bc-minecraft-bedrock-project';
 import { MCIgnore, MCProject } from 'bc-minecraft-project';
-import { Emitter } from 'vscode-languageserver';
 import { Glob } from '../../files/glob';
 import { getExtension, Vscode } from '../../util';
 import { DataCache } from '../caches';
@@ -10,11 +9,10 @@ import { TextDocument } from '../documents/text-document';
 import { IExtendedLogger } from '../logger/logger';
 import { InternalDiagnoser } from './diagnoser';
 
-export class InternalContext implements DiagnoserContext<TextDocument> {
+export class InternalContext implements DiagnoserContext<TextDocument, InternalDiagnoser> {
   private getCacheFn: () => ProjectData;
   private logger: IExtendedLogger;
   private documents: IDocumentManager;
-  private _onDiagnosingDone: Emitter<InternalDiagnoser>;
 
   private _getFilesCache: DataCache<string, string[]>;
 
@@ -23,14 +21,8 @@ export class InternalContext implements DiagnoserContext<TextDocument> {
     this.getCacheFn = getCacheFn;
     this.documents = documents;
 
-    this._onDiagnosingDone = new Emitter();
-
     this._getFilesCache = new DataCache(DataCache.defaultTimespan);
     this.documents.onDidSave(() => this._getFilesCache.clear());
-  }
-
-  get onDiagnosingFinished() {
-    return this._onDiagnosingDone.event;
   }
 
   /**@inheritdoc*/
@@ -44,7 +36,7 @@ export class InternalContext implements DiagnoserContext<TextDocument> {
     if (project.attributes['diagnostic.enable'] === 'false') return undefined;
     if (project.attributes[`diagnostic${getExtension(doc.uri)}`] === 'false') return undefined;
 
-    return new InternalDiagnoser(doc, project, this, (e) => this._onDiagnosingDone.fire(e));
+    return new InternalDiagnoser(doc, project, this);
   }
 
   /**@inheritdoc*/

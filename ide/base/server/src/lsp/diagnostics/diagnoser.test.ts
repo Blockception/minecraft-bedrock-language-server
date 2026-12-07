@@ -45,11 +45,8 @@ describe('InternalDiagnoser mc-disable', () => {
     const doc = createMockDocument(content);
     const context = createMockContext();
     const project = createMockProject();
-    const items: any[] = [];
     
-    const diagnoser = new InternalDiagnoser(doc, project, context, (d) => {
-      items.push(...d.items);
-    });
+    const diagnoser = new InternalDiagnoser(doc, project, context);
 
     diagnoser.add({ line: 0, character: 0 }, 'Test error', DiagnosticSeverity.error, 'test.error');
     
@@ -64,7 +61,7 @@ say hello world`;
     const context = createMockContext();
     const project = createMockProject();
     
-    const diagnoser = new InternalDiagnoser(doc, project, context, () => {});
+    const diagnoser = new InternalDiagnoser(doc, project, context);
 
     diagnoser.add({ line: 1, character: 0 }, 'Test error', DiagnosticSeverity.error, 'test.error');
     
@@ -78,7 +75,7 @@ say hello world`;
     const context = createMockContext();
     const project = createMockProject();
     
-    const diagnoser = new InternalDiagnoser(doc, project, context, () => {});
+    const diagnoser = new InternalDiagnoser(doc, project, context);
 
     diagnoser.add({ line: 1, character: 0 }, 'Test error', DiagnosticSeverity.error, 'test.error');
     
@@ -93,7 +90,7 @@ say goodbye world`;
     const context = createMockContext();
     const project = createMockProject();
     
-    const diagnoser = new InternalDiagnoser(doc, project, context, () => {});
+    const diagnoser = new InternalDiagnoser(doc, project, context);
 
     diagnoser.add({ line: 2, character: 0 }, 'Test error', DiagnosticSeverity.error, 'test.error');
     
@@ -107,7 +104,7 @@ say hello world`;
     const context = createMockContext();
     const project = createMockProject();
     
-    const diagnoser = new InternalDiagnoser(doc, project, context, () => {});
+    const diagnoser = new InternalDiagnoser(doc, project, context);
 
     diagnoser.add({ line: 1, character: 0 }, 'Test error 1', DiagnosticSeverity.error, 'test.error1');
     diagnoser.add({ line: 1, character: 0 }, 'Test error 2', DiagnosticSeverity.error, 'test.error2');
@@ -126,7 +123,7 @@ say goodbye world`;
     const context = createMockContext();
     const project = createMockProject();
     
-    const diagnoser = new InternalDiagnoser(doc, project, context, () => {});
+    const diagnoser = new InternalDiagnoser(doc, project, context);
 
     diagnoser.add({ line: 1, character: 0 }, 'Test error 1', DiagnosticSeverity.error, 'test.error1');
     diagnoser.add({ line: 3, character: 0 }, 'Test error 2', DiagnosticSeverity.error, 'test.error2');

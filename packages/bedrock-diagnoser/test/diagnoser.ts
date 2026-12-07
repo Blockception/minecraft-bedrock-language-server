@@ -4,8 +4,8 @@ import { MCProject } from 'bc-minecraft-project';
 import {
   DiagnosticsBuilderContent,
   DiagnosticSeverity,
+  DiagnosticsBuilder,
   DocumentDiagnosticsBuilder,
-  ManagedDiagnosticsBuilder,
 } from '../src/types';
 import { TestProjectData } from './testprojectdata';
 
@@ -17,25 +17,19 @@ export interface Error {
   data?: unknown;
 }
 
-export class TestDiagnoser<T extends TextDocument = TextDocument> implements ManagedDiagnosticsBuilder<T> {
+export class TestDiagnoser<T extends TextDocument = TextDocument> implements DiagnosticsBuilder<T> {
   public items: Error[];
 
   public context: DiagnosticsBuilderContent<T>;
   public project: MCProject;
-  public doneMark: boolean;
 
   constructor(
     context: DiagnosticsBuilderContent<T> | undefined = undefined,
     project: MCProject | undefined = undefined,
   ) {
-    this.doneMark = false;
     this.context = context ?? TestProjectData.createContext();
     this.project = project ?? MCProject.createEmpty();
     this.items = [];
-  }
-
-  done(): void {
-    this.doneMark = true;
   }
 
   /**
@@ -57,10 +51,6 @@ export class TestDiagnoser<T extends TextDocument = TextDocument> implements Man
       error.data = data;
     }
     this.items.push(error);
-  }
-
-  expectDone(): void {
-    expect(this.doneMark).toBeDefined();
   }
 
   /**

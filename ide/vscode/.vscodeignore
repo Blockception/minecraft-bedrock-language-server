@@ -77,3 +77,4 @@ minecraft-bedrock-schemas/**/NOTE.md
 !minecraft-bedrock-schemas/resource/*json
 !minecraft-bedrock-schemas/skinpacks
 !minecraft-bedrock-schemas/skinpacks/*json
+!minecraft-bedrock-schemas/**/*.json
