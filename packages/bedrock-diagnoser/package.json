@@ -1,6 +1,6 @@
 {
   "name": "bc-minecraft-bedrock-diagnoser",
-  "version": "1.25.0-1",
+  "version": "1.26.0-0",
   "description": "A typescript package library that provides diagnostics for minecraft bedrock projects",
   "author": {
     "name": "Blockception Ltd",
