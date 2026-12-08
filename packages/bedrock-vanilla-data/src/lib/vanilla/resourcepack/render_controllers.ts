@@ -70,6 +70,7 @@ export const RenderControllers: string[] = [
   "controller.render.fox",
   "controller.render.fox.v2",
   "controller.render.frog",
+  "controller.render.frostbite",
   "controller.render.ghast",
   "controller.render.glow_squid",
   "controller.render.glow_squid.v2",

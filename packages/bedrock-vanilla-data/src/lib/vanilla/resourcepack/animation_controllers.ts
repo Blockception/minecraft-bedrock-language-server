@@ -557,6 +557,18 @@ export const AnimationControllers: AnimationController[] = [
     "sounds": []
   },
   {
+    "id": "controller.animation.frostbite.attack",
+    "animations": [
+      "arms_idle",
+      "baby_arms_idle",
+      "zombie_attack_bare_hand",
+      "baby_zombie_attack_bare_hand",
+      "ranged_attack_rotations"
+    ],
+    "particles": [],
+    "sounds": []
+  },
+  {
     "id": "controller.animation.ghast.move",
     "animations": [
       "move"
@@ -1062,10 +1074,10 @@ export const AnimationControllers: AnimationController[] = [
   {
     "id": "controller.animation.player.first_person_map",
     "animations": [
-      "first_person_map_hold_main_hand",
-      "first_person_map_hold_off_hand",
       "first_person_map_hold",
-      "first_person_map_hold_attack"
+      "first_person_map_hold_attack",
+      "first_person_map_hold_main_hand",
+      "first_person_map_hold_off_hand"
     ],
     "particles": [],
     "sounds": []

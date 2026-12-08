@@ -131,6 +131,7 @@ export const Biomes: Biome[] = [
       "ocean",
       "overworld",
       "spawns_cold_variant_farm_animals",
+      "spawns_cold_variant_frogs",
       "fast_fishing",
       "high_seas"
     ]
@@ -146,6 +147,7 @@ export const Biomes: Biome[] = [
       "taiga",
       "has_structure_trail_ruins",
       "spawns_cold_variant_farm_animals",
+      "spawns_cold_variant_frogs",
       "has_structure_abandoned_camp"
     ]
   },
@@ -174,7 +176,8 @@ export const Biomes: Biome[] = [
       "mutated",
       "taiga",
       "overworld_generation",
-      "spawns_cold_variant_farm_animals"
+      "spawns_cold_variant_farm_animals",
+      "spawns_cold_variant_frogs"
     ]
   },
   {
@@ -209,6 +212,7 @@ export const Biomes: Biome[] = [
       "ocean",
       "overworld",
       "spawns_cold_variant_farm_animals",
+      "spawns_cold_variant_frogs",
       "fast_fishing",
       "high_seas"
     ]
@@ -339,7 +343,8 @@ export const Biomes: Biome[] = [
       "monster",
       "mountain",
       "overworld",
-      "spawns_cold_variant_farm_animals"
+      "spawns_cold_variant_farm_animals",
+      "spawns_cold_variant_frogs"
     ]
   },
   {
@@ -363,6 +368,7 @@ export const Biomes: Biome[] = [
       "mountain",
       "overworld",
       "spawns_cold_variant_farm_animals",
+      "spawns_cold_variant_frogs",
       "has_structure_abandoned_camp"
     ]
   },
@@ -482,6 +488,23 @@ export const Biomes: Biome[] = [
       "spawns_nether_mobs",
       "spawn_zombified_piglin",
       "spawns_warm_variant_farm_animals"
+    ]
+  },
+  {
+    "id": "minecraft:ice_caves",
+    "tags": [
+      "caves",
+      "ice_caves",
+      "frozen",
+      "overworld",
+      "monster",
+      "spawns_cold_variant_farm_animals",
+      "spawns_cold_variant_frogs",
+      "no_dirt",
+      "no_granite",
+      "hosted_ores",
+      "intrusive_deposits",
+      "no_glow_lichen"
     ]
   },
   {
@@ -607,6 +630,7 @@ export const Biomes: Biome[] = [
       "ocean",
       "overworld",
       "spawns_cold_variant_farm_animals",
+      "spawns_cold_variant_frogs",
       "spawns_polar_bears_on_alternate_blocks",
       "fast_fishing",
       "high_seas"
@@ -965,7 +989,8 @@ export const Biomes: Biome[] = [
       "mountains",
       "monster",
       "overworld",
-      "spawns_cold_variant_farm_animals"
+      "spawns_cold_variant_farm_animals",
+      "spawns_cold_variant_frogs"
     ]
   },
   {

@@ -487,7 +487,10 @@ export const Entities: Entity[] = [
       "minecraft:has_target",
       "minecraft:lost_target",
       "minecraft:switch_to_melee",
-      "minecraft:switch_to_ranged"
+      "minecraft:switch_to_ranged",
+      "minecraft:start_transforming_into_zombie",
+      "minecraft:stop_transforming",
+      "minecraft:convert_to_zombie"
     ],
     "families": [
       "drowned",
@@ -667,8 +670,31 @@ export const Entities: Entity[] = [
   },
   {
     "id": "minecraft:frostbite",
-    "events": [],
-    "families": []
+    "events": [
+      "minecraft:entity_born",
+      "minecraft:entity_spawned",
+      "minecraft:as_adult",
+      "minecraft:as_ranged_adult",
+      "minecraft:as_baby",
+      "minecraft:as_baby_jockey",
+      "minecraft:as_ranged_baby",
+      "minecraft:as_ranged_baby_jockey",
+      "minecraft:enable_mode_switcher",
+      "minecraft:disable_mode_switcher",
+      "minecraft:switch_to_melee",
+      "minecraft:switch_to_ranged",
+      "minecraft:start_transforming_into_zombie",
+      "minecraft:stop_transforming",
+      "minecraft:convert_to_zombie"
+    ],
+    "families": [
+      "frostbite",
+      "zombie",
+      "undead",
+      "monster",
+      "mob",
+      "baby_undead"
+    ]
   },
   {
     "id": "minecraft:ghast",
@@ -816,8 +842,10 @@ export const Entities: Entity[] = [
       "minecraft:on_start_riding_camel_husk",
       "minecraft:on_stop_riding_camel_husk",
       "minecraft:start_transforming_into_zombie",
+      "minecraft:start_transforming_into_frostbite",
       "minecraft:stop_transforming",
-      "minecraft:convert_to_zombie"
+      "minecraft:convert_to_zombie",
+      "minecraft:convert_to_frostbite"
     ],
     "families": [
       "husk",
@@ -832,7 +860,10 @@ export const Entities: Entity[] = [
   {
     "id": "minecraft:ice_ball",
     "events": [],
-    "families": []
+    "families": [
+      "projectile",
+      "ice_ball"
+    ]
   },
   {
     "id": "minecraft:iron_golem",
@@ -1553,7 +1584,8 @@ export const Entities: Entity[] = [
       "minecraft:become_sticky",
       "minecraft:become_high_resistance",
       "minecraft:become_explosive",
-      "minecraft:become_hot"
+      "minecraft:become_hot",
+      "minecraft:become_cold"
     ],
     "families": [
       "sulfur_cube",
@@ -1999,8 +2031,10 @@ export const Entities: Entity[] = [
       "minecraft:on_start_riding_zombie_horse",
       "minecraft:on_stop_riding_zombie_horse",
       "minecraft:start_transforming_into_drowned",
+      "minecraft:start_transforming_into_frostbite",
       "minecraft:stop_transforming",
-      "minecraft:convert_to_drowned"
+      "minecraft:convert_to_drowned",
+      "minecraft:convert_to_frostbite"
     ],
     "families": [
       "zombie",

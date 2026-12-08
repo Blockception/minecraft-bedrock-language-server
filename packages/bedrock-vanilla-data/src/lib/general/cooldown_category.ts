@@ -2,6 +2,7 @@
 
 export const CooldownCategory: string[] = [
   "minecraft:chorusfruit",
+  "minecraft:editor_comment",
   "minecraft:ender_pearl",
   "minecraft:goat_horn",
   "minecraft:shield",
