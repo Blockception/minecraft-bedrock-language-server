@@ -856,6 +856,12 @@ export const Blocks: Block[] = [
     ]
   },
   {
+    "id": "minecraft:brittle_ice",
+    "properties": [
+      "age"
+    ]
+  },
+  {
     "id": "minecraft:brown_candle",
     "properties": [
       "candles",
@@ -997,6 +1003,26 @@ export const Blocks: Block[] = [
   },
   {
     "id": "minecraft:calcite",
+    "properties": []
+  },
+  {
+    "id": "minecraft:calcite_double_slab",
+    "properties": []
+  },
+  {
+    "id": "minecraft:calcite_pillar",
+    "properties": []
+  },
+  {
+    "id": "minecraft:calcite_slab",
+    "properties": []
+  },
+  {
+    "id": "minecraft:calcite_stairs",
+    "properties": []
+  },
+  {
+    "id": "minecraft:calcite_wall",
     "properties": []
   },
   {
@@ -1235,6 +1261,10 @@ export const Blocks: Block[] = [
     "properties": []
   },
   {
+    "id": "minecraft:chiseled_packed_ice",
+    "properties": []
+  },
+  {
     "id": "minecraft:chiseled_polished_blackstone",
     "properties": []
   },
@@ -1254,6 +1284,10 @@ export const Blocks: Block[] = [
   },
   {
     "id": "minecraft:chiseled_sandstone",
+    "properties": []
+  },
+  {
+    "id": "minecraft:chiseled_soulshale",
     "properties": []
   },
   {
@@ -2321,12 +2355,6 @@ export const Blocks: Block[] = [
   {
     "id": "minecraft:dirt_with_roots",
     "properties": []
-  },
-  {
-    "id": "minecraft:disc_press",
-    "properties": [
-      "minecraft:cardinal_direction"
-    ]
   },
   {
     "id": "minecraft:dispenser",
@@ -4625,6 +4653,26 @@ export const Blocks: Block[] = [
     "properties": []
   },
   {
+    "id": "minecraft:packed_ice_brick_double_slab",
+    "properties": []
+  },
+  {
+    "id": "minecraft:packed_ice_brick_slab",
+    "properties": []
+  },
+  {
+    "id": "minecraft:packed_ice_brick_stairs",
+    "properties": []
+  },
+  {
+    "id": "minecraft:packed_ice_brick_wall",
+    "properties": []
+  },
+  {
+    "id": "minecraft:packed_ice_bricks",
+    "properties": []
+  },
+  {
     "id": "minecraft:packed_mud",
     "properties": []
   },
@@ -5048,6 +5096,46 @@ export const Blocks: Block[] = [
     ]
   },
   {
+    "id": "minecraft:polished_calcite",
+    "properties": []
+  },
+  {
+    "id": "minecraft:polished_calcite_brick_double_slab",
+    "properties": []
+  },
+  {
+    "id": "minecraft:polished_calcite_brick_slab",
+    "properties": []
+  },
+  {
+    "id": "minecraft:polished_calcite_brick_stairs",
+    "properties": []
+  },
+  {
+    "id": "minecraft:polished_calcite_brick_wall",
+    "properties": []
+  },
+  {
+    "id": "minecraft:polished_calcite_bricks",
+    "properties": []
+  },
+  {
+    "id": "minecraft:polished_calcite_double_slab",
+    "properties": []
+  },
+  {
+    "id": "minecraft:polished_calcite_slab",
+    "properties": []
+  },
+  {
+    "id": "minecraft:polished_calcite_stairs",
+    "properties": []
+  },
+  {
+    "id": "minecraft:polished_calcite_wall",
+    "properties": []
+  },
+  {
     "id": "minecraft:polished_cinnabar",
     "properties": []
   },
@@ -5386,6 +5474,7 @@ export const Blocks: Block[] = [
   {
     "id": "minecraft:powered_repeater",
     "properties": [
+      "locked",
       "minecraft:cardinal_direction",
       "repeater_delay"
     ]
@@ -5950,6 +6039,7 @@ export const Blocks: Block[] = [
   {
     "id": "minecraft:scaffolding",
     "properties": [
+      "bottom",
       "stability",
       "stability_check"
     ]
@@ -6157,6 +6247,26 @@ export const Blocks: Block[] = [
   },
   {
     "id": "minecraft:snow",
+    "properties": []
+  },
+  {
+    "id": "minecraft:snow_brick_double_slab",
+    "properties": []
+  },
+  {
+    "id": "minecraft:snow_brick_slab",
+    "properties": []
+  },
+  {
+    "id": "minecraft:snow_brick_stairs",
+    "properties": []
+  },
+  {
+    "id": "minecraft:snow_brick_wall",
+    "properties": []
+  },
+  {
+    "id": "minecraft:snow_bricks",
     "properties": []
   },
   {
@@ -6898,6 +7008,7 @@ export const Blocks: Block[] = [
   {
     "id": "minecraft:unpowered_repeater",
     "properties": [
+      "locked",
       "minecraft:cardinal_direction",
       "repeater_delay"
     ]

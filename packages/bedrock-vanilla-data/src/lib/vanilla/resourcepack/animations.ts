@@ -2143,6 +2143,24 @@ export const Animations: Animation[] = [
     "sounds": []
   },
   {
+    "id": "animation.frostbite.arms_idle",
+    "bones": [
+      "leftarm",
+      "rightarm"
+    ],
+    "particles": [],
+    "sounds": []
+  },
+  {
+    "id": "animation.frostbite.baby_arms_idle",
+    "bones": [
+      "leftarm",
+      "rightarm"
+    ],
+    "particles": [],
+    "sounds": []
+  },
+  {
     "id": "animation.ghast.move",
     "bones": [
       "tentacles_0",
@@ -3975,7 +3993,8 @@ export const Animations: Animation[] = [
     "id": "animation.player.first_person.base_pose",
     "bones": [
       "body",
-      "head"
+      "head",
+      "leftitem"
     ],
     "particles": [],
     "sounds": []
@@ -4009,8 +4028,7 @@ export const Animations: Animation[] = [
     "id": "animation.player.first_person.empty_hand",
     "bones": [
       "rightarm",
-      "rightitem",
-      "leftitem"
+      "rightitem"
     ],
     "particles": [],
     "sounds": []

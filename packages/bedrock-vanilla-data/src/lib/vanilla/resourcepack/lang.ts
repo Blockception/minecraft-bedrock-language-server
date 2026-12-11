@@ -878,7 +878,7 @@ export const Langs: Lang[] = [
   },
   {
     "id": "accessibility.textbox.tts.title",
-    "value": "Textbox"
+    "value": "Text input"
   },
   {
     "id": "accessibility.toast",
@@ -2489,6 +2489,10 @@ export const Langs: Lang[] = [
     "value": "WARNING! Message was filtered - Original Message: %s"
   },
   {
+    "id": "chat.managedChat.signInRequired",
+    "value": "You need to be signed in to a Microsoft account to chat in this world."
+  },
+  {
     "id": "chat.mentions.autocomplete.allPlayers",
     "value": "mention all players"
   },
@@ -2499,6 +2503,10 @@ export const Langs: Lang[] = [
   {
     "id": "chat.newMessages",
     "value": "New messages"
+  },
+  {
+    "id": "chat.options",
+    "value": "Options for Chat"
   },
   {
     "id": "chat.realmsFilterDisabled",
@@ -3533,6 +3541,34 @@ export const Langs: Lang[] = [
     "value": "%1$s has been changed"
   },
   {
+    "id": "commands.chat.description",
+    "value": "Shows or hides a chat channel, or sends a message to one."
+  },
+  {
+    "id": "commands.chatchannel.hidden.global",
+    "value": "Global chat hidden. Use '/chat show %1$s' to see it again."
+  },
+  {
+    "id": "commands.chatchannel.hidden.party",
+    "value": "Party chat hidden. Use '/chat show %1$s' to see it again."
+  },
+  {
+    "id": "commands.chatchannel.hidden.world",
+    "value": "World chat hidden. Use '/chat show %1$s' to see it again."
+  },
+  {
+    "id": "commands.chatchannel.shown.global",
+    "value": "Global chat shown"
+  },
+  {
+    "id": "commands.chatchannel.shown.party",
+    "value": "Party chat shown"
+  },
+  {
+    "id": "commands.chatchannel.shown.world",
+    "value": "World chat shown"
+  },
+  {
     "id": "commands.chunkinfo.compiled",
     "value": "Chunk is compiled."
   },
@@ -4493,6 +4529,14 @@ export const Langs: Lang[] = [
     "value": "Data tag parsing failed: %1$s"
   },
   {
+    "id": "commands.global.description",
+    "value": "Sends a message in the global chat channel."
+  },
+  {
+    "id": "commands.global.unavailable",
+    "value": "Global chat isn't available in this world."
+  },
+  {
     "id": "commands.globalpause.description",
     "value": "Sets or gets the paused state of the game for all players."
   },
@@ -4747,6 +4791,18 @@ export const Langs: Lang[] = [
   {
     "id": "commands.locate.description",
     "value": "Displays the coordinates for the closest structure or biome of a given type."
+  },
+  {
+    "id": "commands.locate.poi.noplayer",
+    "value": "The command can only be used by a valid player"
+  },
+  {
+    "id": "commands.locate.poi.not_found",
+    "value": "Could not find a point of interest of type \"%s\" within reasonable distance"
+  },
+  {
+    "id": "commands.locate.poi.success",
+    "value": "The nearest %1$s is at %2$s %3$s %4$s (%5 blocks away)"
   },
   {
     "id": "commands.locate.structure.fail.noplayer",
@@ -7205,6 +7261,14 @@ export const Langs: Lang[] = [
     "value": "Select Recipe"
   },
   {
+    "id": "controller.buttonTip.split.decrease",
+    "value": "Decrease Amount"
+  },
+  {
+    "id": "controller.buttonTip.split.increase",
+    "value": "Increase Amount"
+  },
+  {
     "id": "controller.buttonTip.swap",
     "value": "Swap"
   },
@@ -7597,6 +7661,18 @@ export const Langs: Lang[] = [
     "value": "You need to collect blocks to craft!"
   },
   {
+    "id": "craftingScreen.armorHidden",
+    "value": "Armor hidden"
+  },
+  {
+    "id": "craftingScreen.armorVisible",
+    "value": "Armor visible"
+  },
+  {
+    "id": "craftingScreen.hideArmor",
+    "value": "Hide Armor"
+  },
+  {
     "id": "craftingScreen.tab.allItems",
     "value": "All items"
   },
@@ -7985,6 +8061,18 @@ export const Langs: Lang[] = [
     "value": "Advanced"
   },
   {
+    "id": "createWorldScreen.allowHideArmor",
+    "value": "Invisible Armor"
+  },
+  {
+    "id": "createWorldScreen.allowHideArmor.description",
+    "value": "Let players hide their equipped armor from the inventory screen"
+  },
+  {
+    "id": "createWorldScreen.allowHideArmor.name",
+    "value": "Invisible armor"
+  },
+  {
     "id": "createWorldScreen.alwaysDay",
     "value": "Always Day"
   },
@@ -8233,6 +8321,22 @@ export const Langs: Lang[] = [
     "value": "Use \"-beta\" versions of API modules in add-on packs"
   },
   {
+    "id": "createWorldScreen.experimentalNetherSpawningBalance",
+    "value": "Nether Spawning Rebalancing"
+  },
+  {
+    "id": "createWorldScreen.experimentalNetherSpawningBalanceDescription",
+    "value": "Adjusts Nether mob density and fortress spawning to more closely resemble Java Edition"
+  },
+  {
+    "id": "createWorldScreen.experimentalOffhandParityDescription",
+    "value": "Enable equipping and using items in the off-hand"
+  },
+  {
+    "id": "createWorldScreen.experimentalOffhandParityTitle",
+    "value": "Off-hand Parity"
+  },
+  {
     "id": "createWorldScreen.experimentalPoi",
     "value": "Points of Interest (POI)"
   },
@@ -8255,14 +8359,6 @@ export const Langs: Lang[] = [
   {
     "id": "createWorldScreen.experimentalVoxelShapeFeaturesDescription",
     "value": "Enables the use of voxel shapes for some vanilla and custom blocks"
-  },
-  {
-    "id": "createWorldScreen.experimentalY2026Drop4",
-    "value": "Drop 4 of 2026"
-  },
-  {
-    "id": "createWorldScreen.experimentalY2026Drop4Description",
-    "value": "Venture into a frozen new cave and brave its icy hazards"
   },
   {
     "id": "createWorldScreen.fireSpreads",
@@ -9634,7 +9730,7 @@ export const Langs: Lang[] = [
   },
   {
     "id": "disabledSkin.body.dressingRoom",
-    "value": "This server has %s disabled. Are you sure want to keep this skin equipped?"
+    "value": "This server has %s disabled. Are you sure you want to keep this skin equipped?"
   },
   {
     "id": "disabledSkin.body.onJoin",
@@ -9990,7 +10086,7 @@ export const Langs: Lang[] = [
   },
   {
     "id": "disconnectionScreen.editor.mismatchVanillaWorld",
-    "value": "This world is a not in Editor Mode. It cannot be loaded."
+    "value": "This world is not in Editor Mode. It cannot be loaded."
   },
   {
     "id": "disconnectionScreen.editor.notAllowed",
@@ -10494,7 +10590,7 @@ export const Langs: Lang[] = [
   },
   {
     "id": "dr.accessibility.purchaseable",
-    "value": "Purchaseable"
+    "value": "Purchasable"
   },
   {
     "id": "dr.accessibility.redeemable",
@@ -11445,6 +11541,10 @@ export const Langs: Lang[] = [
     "value": "Switching to Classic Skins"
   },
   {
+    "id": "dr.offline_title_format",
+    "value": "%s - Offline"
+  },
+  {
     "id": "dr.primary_channel",
     "value": "Primary"
   },
@@ -11989,6 +12089,10 @@ export const Langs: Lang[] = [
     "value": "∞"
   },
   {
+    "id": "effect.freezing",
+    "value": "Freezing"
+  },
+  {
     "id": "effect.infested",
     "value": "Infested"
   },
@@ -12461,6 +12565,10 @@ export const Langs: Lang[] = [
     "value": "Frog"
   },
   {
+    "id": "entity.frostbite.name",
+    "value": "Frostbite"
+  },
+  {
     "id": "entity.furnace_minecart.name",
     "value": "Minecart with Furnace"
   },
@@ -12499,6 +12607,10 @@ export const Langs: Lang[] = [
   {
     "id": "entity.husk.name",
     "value": "Husk"
+  },
+  {
+    "id": "entity.ice_ball.name",
+    "value": "Ice Ball"
   },
   {
     "id": "entity.iron_golem.name",
@@ -13994,7 +14106,7 @@ export const Langs: Lang[] = [
   },
   {
     "id": "gui.copyWorld.failedTitle",
-    "value": "An error has occured"
+    "value": "An error has occurred"
   },
   {
     "id": "gui.custom",
@@ -14503,6 +14615,10 @@ export const Langs: Lang[] = [
   {
     "id": "howtoplay.armor.text.5.gamepad",
     "value": "The Shield will block incoming damage. The Shield can be equipped in the offhand slot as well as the hotbar. Press :_input_key.sneak: or press :_gamepad_stick_right: to toggle block with the Shield."
+  },
+  {
+    "id": "howtoplay.armor.text.5.gamepad_and_mouse",
+    "value": "The Shield will block incoming damage. The Shield can be equipped in the offhand slot as well as the hotbar. Press :_input_key.sneak: or press :_gamepad_stick_right:/:_gamepad_stick_left: to toggle block with the Shield."
   },
   {
     "id": "howtoplay.armor.text.5.keyboard",
@@ -15229,6 +15345,10 @@ export const Langs: Lang[] = [
     "value": "To fly when in Creative Mode, press :_input_key.jump: twice quickly. To exit flying, repeat the action. To fly faster, push :_gamepad_stick_left: forward twice in rapid succession while flying. When in flying mode, you can hold down :_input_key.jump: to move up and :_input_key.sneak: to move down."
   },
   {
+    "id": "howtoplay.creativeMode.text.4.gamepad_and_mouse",
+    "value": "To fly when in Creative Mode, press :_input_key.jump: twice quickly. To exit flying, repeat the action. To fly faster, push :_gamepad_stick_left:/:_gamepad_stick_right: forward twice in rapid succession while flying. When in flying mode, you can hold down :_input_key.jump: to move up and :_input_key.sneak: to move down."
+  },
+  {
     "id": "howtoplay.creativeMode.text.4.keyboard",
     "value": "To fly when in Creative Mode, press :_input_key.jump: twice quickly. To exit flying, repeat the action. To fly faster, push :_input_key.forward: twice in rapid succession or press :_input_key.sprint: while flying. When in flying mode, you can hold down :_input_key.jump: to move up and :_input_key.sneak: to move down."
   },
@@ -15905,6 +16025,10 @@ export const Langs: Lang[] = [
     "value": "Want to move something between your §ehotbar§f and your inventory? Use the cursor to select an item and press :_gamepad_face_button_down:. Then, move your cursor to an empty item slot and press again to drop the item."
   },
   {
+    "id": "howtoplay.inventory.text.2.gamepad_and_mouse",
+    "value": "Want to move something between your §ehotbar§f and your inventory? Use the cursor to select an item and press :_gamepad_bumper_right:/:_gamepad_bumper_left:. Then, move your cursor to an empty item slot and press again to drop the item."
+  },
+  {
     "id": "howtoplay.inventory.text.2.keyboard",
     "value": "Want to move something between your §ehotbar§f and your inventory? Open your inventory, click the item of your choice, then drag it to the empty item slot you'd like to move it to."
   },
@@ -16209,6 +16333,10 @@ export const Langs: Lang[] = [
     "value": "Look around with :_gamepad_stick_right:."
   },
   {
+    "id": "howtoplay.movingAround.text.2.gamepad_and_mouse",
+    "value": "Look around with mouse controls."
+  },
+  {
     "id": "howtoplay.movingAround.text.2.keyboard",
     "value": "Look around with the mouse."
   },
@@ -16219,6 +16347,10 @@ export const Langs: Lang[] = [
   {
     "id": "howtoplay.movingAround.text.3.gamepad",
     "value": "Move around the world using :_gamepad_stick_left:."
+  },
+  {
+    "id": "howtoplay.movingAround.text.3.gamepad_and_mouse",
+    "value": "Move around the world using :_gamepad_stick_left:/:_gamepad_stick_right:."
   },
   {
     "id": "howtoplay.movingAround.text.3.touch.joystick_crosshair",
@@ -17037,6 +17169,10 @@ export const Langs: Lang[] = [
     "value": "Use :_gamepad_stick_right: to rotate the 3D preview."
   },
   {
+    "id": "howtoplay.structureBlocks.text.9.gamepad_and_mouse",
+    "value": "Use :_gamepad_stick_right:/:_gamepad_stick_left: to rotate the 3D preview."
+  },
+  {
     "id": "howtoplay.structureBlocks.text.9.keyboard",
     "value": "Press :_input_key.attack: and drag, to rotate the 3D preview."
   },
@@ -17225,6 +17361,10 @@ export const Langs: Lang[] = [
     "value": "Press :_input_key.use: while looking at a Minecart to hop in and ride. Push :_gamepad_stick_left: forward to roll forward. Press :_input_key.jump: or :_input_key.sneak: to get out."
   },
   {
+    "id": "howtoplay.transportation.text.3.gamepad_and_mouse",
+    "value": "Press :_input_key.use: while looking at a Minecart to hop in and ride. Push :_gamepad_stick_left:/:_gamepad_stick_right: forward to roll forward. Press :_input_key.jump: or :_input_key.sneak: to get out."
+  },
+  {
     "id": "howtoplay.transportation.text.3.keyboard",
     "value": "Press :_input_key.use: while looking at a Minecart to hop in and ride. Press :_input_key.forward: to roll forward. Press :_input_key.jump: or :_input_key.sneak: to get out."
   },
@@ -17251,6 +17391,10 @@ export const Langs: Lang[] = [
   {
     "id": "howtoplay.transportation.text.5.gamepad",
     "value": "Press :_input_key.use: while looking at a Boat to board it. Push :_gamepad_stick_left: left or right to turn. Push :_gamepad_stick_left: forward to move forward. Press :_input_key.jump: or :_input_key.sneak: to get out."
+  },
+  {
+    "id": "howtoplay.transportation.text.5.gamepad_and_mouse",
+    "value": "Press :_input_key.use: while looking at a Boat to board it. Push :_gamepad_stick_left:/:_gamepad_stick_right: left or right to turn. Push :_gamepad_stick_left:/:_gamepad_stick_right: forward to move forward. Press :_input_key.jump: or :_input_key.sneak: to get out."
   },
   {
     "id": "howtoplay.transportation.text.5.keyboard",
@@ -17685,10 +17829,6 @@ export const Langs: Lang[] = [
     "value": "Collect"
   },
   {
-    "id": "hudScreen.tooltip.crafting",
-    "value": "Crafting"
-  },
-  {
     "id": "hudScreen.tooltip.dig",
     "value": "Dig Path"
   },
@@ -17819,6 +17959,10 @@ export const Langs: Lang[] = [
   {
     "id": "hudScreen.tooltip.sleep",
     "value": "Sleep"
+  },
+  {
+    "id": "hudScreen.tooltip.swapOffhand",
+    "value": "Swap Off-hand"
   },
   {
     "id": "hudScreen.tooltip.throw",
@@ -22073,6 +22217,10 @@ export const Langs: Lang[] = [
     "value": "Howl Pottery Sherd"
   },
   {
+    "id": "item.ice_ball.name",
+    "value": "Ice Ball"
+  },
+  {
     "id": "item.iron_axe.name",
     "value": "Iron Axe"
   },
@@ -22529,6 +22677,10 @@ export const Langs: Lang[] = [
     "value": "Ominous Bottle"
   },
   {
+    "id": "item.ominous_bottle.tooltip",
+    "value": "Causes an ominous event when~LINEBREAK~entering a village or trial chamber"
+  },
+  {
     "id": "item.ominous_trial_key.name",
     "value": "Ominous Trial Key"
   },
@@ -22733,6 +22885,10 @@ export const Langs: Lang[] = [
     "value": "C418 - far"
   },
   {
+    "id": "item.record_flurry.desc",
+    "value": "Hyper Potions - Flurry"
+  },
+  {
     "id": "item.record_lava_chicken.desc",
     "value": "Hyper Potions - Lava Chicken"
   },
@@ -22806,7 +22962,7 @@ export const Langs: Lang[] = [
   },
   {
     "id": "item.repeater.name",
-    "value": "Redstone Repeater"
+    "value": "Repeater"
   },
   {
     "id": "item.resin_brick.name",
@@ -23135,6 +23291,10 @@ export const Langs: Lang[] = [
   {
     "id": "item.spawn_egg.entity.frog.name",
     "value": "Frog Spawn Egg"
+  },
+  {
+    "id": "item.spawn_egg.entity.frostbite.name",
+    "value": "Frostbite Spawn Egg"
   },
   {
     "id": "item.spawn_egg.entity.ghast.name",
@@ -24577,6 +24737,10 @@ export const Langs: Lang[] = [
     "value": "Chat button"
   },
   {
+    "id": "key.closeCustomScreens",
+    "value": "Close Custom Screens"
+  },
+  {
     "id": "key.codeBuilder",
     "value": "Code Builder"
   },
@@ -24869,30 +25033,6 @@ export const Langs: Lang[] = [
     "value": "Take Screenshot"
   },
   {
-    "id": "key.script_cancel",
-    "value": "Cancel Current Action"
-  },
-  {
-    "id": "key.script_open_chat",
-    "value": "Open Chat UI"
-  },
-  {
-    "id": "key.script_open_inventory",
-    "value": "Open Inventory UI"
-  },
-  {
-    "id": "key.script_open_map",
-    "value": "Open Map UI"
-  },
-  {
-    "id": "key.script_open_mission",
-    "value": "Open Mission UI"
-  },
-  {
-    "id": "key.script_toggle",
-    "value": "Toggle Mouse Mode"
-  },
-  {
     "id": "key.smoothCamera",
     "value": "Toggle Cinematic Camera"
   },
@@ -24931,6 +25071,10 @@ export const Langs: Lang[] = [
   {
     "id": "key.streamToggleMic",
     "value": "Push To Talk/Mute"
+  },
+  {
+    "id": "key.swapOffhand",
+    "value": "Swap Item with Off-hand"
   },
   {
     "id": "key.toggleControlTips",
@@ -25633,6 +25777,10 @@ export const Langs: Lang[] = [
     "value": "Diorite, you either love it or hate it."
   },
   {
+    "id": "lategameTips.28",
+    "value": "Iron Golems can plant poppies on Copper Golems."
+  },
+  {
     "id": "lategameTips.3",
     "value": "Cobblestone is resistant to Ghast fireballs, making it useful for guarding portals."
   },
@@ -25693,6 +25841,10 @@ export const Langs: Lang[] = [
     "value": "Project import finished successfully"
   },
   {
+    "id": "level.editor.import.success.editorOnly",
+    "value": "Project import finished successfully. Project is available in Editor"
+  },
+  {
     "id": "level.export.failed",
     "value": "World export failed"
   },
@@ -25723,6 +25875,10 @@ export const Langs: Lang[] = [
   {
     "id": "level.launch.failed",
     "value": "Launch failed"
+  },
+  {
+    "id": "library.prompt.inGameLink",
+    "value": "You are about to load a new world.  This will save and quit your current game and end any multiplayer connections. Do you want to continue?"
   },
   {
     "id": "licensed_content.goBack",
@@ -26537,6 +26693,26 @@ export const Langs: Lang[] = [
     "value": "Inbox"
   },
   {
+    "id": "menu.joyconMouse.handSelect.left",
+    "value": "Left Joy-Con 2"
+  },
+  {
+    "id": "menu.joyconMouse.handSelect.right",
+    "value": "Right Joy-Con 2"
+  },
+  {
+    "id": "menu.joyconMouse.tab.description",
+    "value": "Input options, sensitivity settings and button mapping for Joy-Con 2 Mouse"
+  },
+  {
+    "id": "menu.joyconMouse.tab.mappings.description",
+    "value": "Remap any and all Joy-Con 2 mouse buttons to play your way"
+  },
+  {
+    "id": "menu.joyconMouse.tab.mappings.title",
+    "value": "Button mapping"
+  },
+  {
     "id": "menu.keyboardAndMouse.access",
     "value": "Press :_gamepad_face_button_down: to open the Keyboard & Mouse Settings."
   },
@@ -26566,7 +26742,7 @@ export const Langs: Lang[] = [
   },
   {
     "id": "menu.keyboardAndMouse.tab.mappings.macro.description",
-    "value": "Assign a keyboard input that will run a command when pressing ALT and the bound key"
+    "value": "Assign keyboard shortcuts to actions for technical scenarios. Shortcuts are used by pressing ALT and the bound key"
   },
   {
     "id": "menu.keyboardAndMouse.tab.mappings.macro.placeholder",
@@ -26574,7 +26750,7 @@ export const Langs: Lang[] = [
   },
   {
     "id": "menu.keyboardAndMouse.tab.mappings.macro.title",
-    "value": "Macros"
+    "value": "Creator"
   },
   {
     "id": "menu.keyboardAndMouse.tab.mappings.title",
@@ -27257,6 +27433,38 @@ export const Langs: Lang[] = [
     "value": "Get to your destination faster with a minecart and some rails!"
   },
   {
+    "id": "midgameTips.70",
+    "value": "Keep your eyes on a Creaking. You'll stop it in its tracks."
+  },
+  {
+    "id": "midgameTips.71",
+    "value": "Creakings appear at night in some Pale Gardens."
+  },
+  {
+    "id": "midgameTips.72",
+    "value": "Keep yourself entertained at night by placing a Creaking Heart between two Pale Oak blocks."
+  },
+  {
+    "id": "midgameTips.73",
+    "value": "Scrape a copper block with an axe to reverse oxidation."
+  },
+  {
+    "id": "midgameTips.74",
+    "value": "Place a carved pumpkin on a copper block to create a Copper Golem."
+  },
+  {
+    "id": "midgameTips.75",
+    "value": "Just add water to a Dried Ghast to watch it grow into a Happy Ghast."
+  },
+  {
+    "id": "midgameTips.76",
+    "value": "Snowballs tempt Happy Ghasts. Harnesses tempt unharnessed ones."
+  },
+  {
+    "id": "midgameTips.77",
+    "value": "A spear works well from horseback or while flying."
+  },
+  {
     "id": "midgameTips.8",
     "value": "Building a portal will allow you to travel to another dimension called the Nether."
   },
@@ -27359,6 +27567,10 @@ export const Langs: Lang[] = [
   {
     "id": "multiplayer.playersSleepingNotPossible",
     "value": "No amount of rest can pass this night"
+  },
+  {
+    "id": "multiplayer.serverPerformanceWarning",
+    "value": "The server is running slowly. Consider reducing resource-intensive activity."
   },
   {
     "id": "multiplayer.stopSleeping",
@@ -27514,7 +27726,7 @@ export const Langs: Lang[] = [
   },
   {
     "id": "networkWorld.multiplayerPrivilegesUnknown",
-    "value": "An unknown error occured which is preventing online play. Please try again later."
+    "value": "An unknown error occurred which is preventing online play. Please try again later."
   },
   {
     "id": "networkWorld.news",
@@ -28034,23 +28246,23 @@ export const Langs: Lang[] = [
   },
   {
     "id": "options.blockLightQuality.high",
-    "value": "Point Lights+"
+    "value": "High"
+  },
+  {
+    "id": "options.blockLightQuality.info_banner",
+    "value": "Some options require the %s experiment and a supported device."
   },
   {
     "id": "options.blockLightQuality.low",
-    "value": "Volumetric Lights"
+    "value": "Low"
   },
   {
     "id": "options.blockLightQuality.medium",
-    "value": "Point Lights"
-  },
-  {
-    "id": "options.blockLightQuality.off",
-    "value": "Standard"
+    "value": "Medium"
   },
   {
     "id": "options.blockLightQuality.ultra",
-    "value": "Point Lights++"
+    "value": "Ultra"
   },
   {
     "id": "options.bloomStrengthSlider",
@@ -28725,6 +28937,14 @@ export const Langs: Lang[] = [
     "value": "Exclusive deals"
   },
   {
+    "id": "options.customcursorsensitivity",
+    "value": "Cursor Sensitivity"
+  },
+  {
+    "id": "options.customcursorsensitivity.description",
+    "value": "Adjust the speed of the cursor in menus"
+  },
+  {
     "id": "options.customiseTouchControls.description",
     "value": "Change on-screen button size and position to fit your play style"
   },
@@ -28846,7 +29066,7 @@ export const Langs: Lang[] = [
   },
   {
     "id": "options.destroyvibration.Touch.description",
-    "value": "Turns on haptic feedback for mining and and other destructive behavior"
+    "value": "Turns on haptic feedback for mining and other destructive behavior"
   },
   {
     "id": "options.destroyvibration.Touch.name",
@@ -29301,6 +29521,34 @@ export const Langs: Lang[] = [
     "value": "Gameplay Tips"
   },
   {
+    "id": "options.dev_grantRealmsDebugSubscription",
+    "value": "Grant %s Debug Entitlement"
+  },
+  {
+    "id": "options.dev_grantRealmsDebugSubscription.failure",
+    "value": "The Realms %s debug entitlement grant failed. Verify that the account is signed in and allow-listed, then try again.\\nTo request that your account be allow-listed, go to the #ask-services-marketplace Slack channel and use the \"Minecoin Debug and Subscription Allowlist\" workflow."
+  },
+  {
+    "id": "options.dev_grantRealmsDebugSubscription.goToRealms",
+    "value": "Go to Realms"
+  },
+  {
+    "id": "options.dev_grantRealmsDebugSubscription.subscriptionDataUnavailable",
+    "value": "Unable to get subscription data at the moment. Check your internet connection and try again later."
+  },
+  {
+    "id": "options.dev_grantRealmsDebugSubscription.success",
+    "value": "Realms %s entitlement granted successfully. Go to the Realms Tab to create your Realm."
+  },
+  {
+    "id": "options.dev_grantRealmsDebugSubscription.title",
+    "value": "Debug Entitlement Grant"
+  },
+  {
+    "id": "options.dev_grantRealmsDebugSubscription.unavailable",
+    "value": "No debug offer is available for Realms %s. This account is either not allow-listed or has reached the maximum number of debug Realms for this tier.\\nTo request that your account be allow-listed, go to the #ask-services-marketplace Slack channel and use the \"Minecoin Debug and Subscription Allowlist\" workflow."
+  },
+  {
     "id": "options.dev_importPacksAsZip",
     "value": "Import Packs as Zip"
   },
@@ -29439,6 +29687,14 @@ export const Langs: Lang[] = [
   {
     "id": "options.dev_realms_sku.production",
     "value": "Production"
+  },
+  {
+    "id": "options.dev_realmsCommerceV2",
+    "value": "Realms Commerce V2"
+  },
+  {
+    "id": "options.dev_realmsCommerceV2.enabled",
+    "value": "Enable Commerce V2"
   },
   {
     "id": "options.dev_realmsEndpoint",
@@ -30517,6 +30773,14 @@ export const Langs: Lang[] = [
     "value": "Small"
   },
   {
+    "id": "options.handSelect",
+    "value": "Joy-Con 2 Mouse Selection"
+  },
+  {
+    "id": "options.handSelect.description",
+    "value": "Choose which Joy-Con 2 to use for mouse input"
+  },
+  {
     "id": "options.hdr_brightness",
     "value": "Gamma"
   },
@@ -30731,6 +30995,34 @@ export const Langs: Lang[] = [
   {
     "id": "options.invertYAxis.Touch.description",
     "value": "Reverses up and down when looking around. Some users find this more comfortable"
+  },
+  {
+    "id": "options.joyconMouse",
+    "value": "Joy-Con 2 Mouse"
+  },
+  {
+    "id": "options.joyconMouse.resetMappings",
+    "value": "Reset mapping to default"
+  },
+  {
+    "id": "options.joyconMouse.resetMappings.buttonLabel",
+    "value": "Reset"
+  },
+  {
+    "id": "options.joyconMouse.resetMappings.description",
+    "value": "Restore all Joy-Con 2 mouse button mappings to their original values"
+  },
+  {
+    "id": "options.joyconMouse.resetSettings",
+    "value": "Reset settings to default"
+  },
+  {
+    "id": "options.joyconMouse.resetSettings.buttonLabel",
+    "value": "Reset"
+  },
+  {
+    "id": "options.joyconMouse.resetSettings.description",
+    "value": "Restore all the above Joy-Con 2 mouse options to their original values"
   },
   {
     "id": "options.joystickMoveVisible",
@@ -31093,6 +31385,14 @@ export const Langs: Lang[] = [
     "value": "ON"
   },
   {
+    "id": "options.onlineAudio",
+    "value": "Online audio"
+  },
+  {
+    "id": "options.onlineAudio.description",
+    "value": "Allow some audio to stream from the internet"
+  },
+  {
     "id": "options.onlyTrustedSkinsAllowed",
     "value": "Only Allow Trusted Skins"
   },
@@ -31255,10 +31555,6 @@ export const Langs: Lang[] = [
   {
     "id": "options.percent.format",
     "value": "%s%%"
-  },
-  {
-    "id": "options.perf_turtle",
-    "value": "Performance Turtle"
   },
   {
     "id": "options.performanceButton",
@@ -33897,6 +34193,22 @@ export const Langs: Lang[] = [
     "value": "Splash Potion of Fire Resistance"
   },
   {
+    "id": "potion.freezing",
+    "value": "Freezing"
+  },
+  {
+    "id": "potion.freezing.linger.name",
+    "value": "Lingering Potion of Freezing"
+  },
+  {
+    "id": "potion.freezing.name",
+    "value": "Potion of Freezing"
+  },
+  {
+    "id": "potion.freezing.splash.name",
+    "value": "Splash Potion of Freezing"
+  },
+  {
     "id": "potion.harm",
     "value": "Instant Damage"
   },
@@ -33951,6 +34263,10 @@ export const Langs: Lang[] = [
   {
     "id": "potion.infested.splash.name",
     "value": "Splash Potion of Infestation"
+  },
+  {
+    "id": "potion.infested.tooltip",
+    "value": "Taking damage spawns silverfish"
   },
   {
     "id": "potion.invisibility",
@@ -34075,6 +34391,10 @@ export const Langs: Lang[] = [
   {
     "id": "potion.oozing.splash.name",
     "value": "Splash Potion of Oozing"
+  },
+  {
+    "id": "potion.oozing.tooltip",
+    "value": "Dying will spawn slimes"
   },
   {
     "id": "potion.poison",
@@ -34237,6 +34557,10 @@ export const Langs: Lang[] = [
     "value": "Splash Potion of Weaving"
   },
   {
+    "id": "potion.weaving.tooltip",
+    "value": "Cobwebs won't slow you down,~LINEBREAK~cobwebs spawn upon death"
+  },
+  {
     "id": "potion.windCharged",
     "value": "Wind Charged"
   },
@@ -34251,6 +34575,10 @@ export const Langs: Lang[] = [
   {
     "id": "potion.windCharged.splash.name",
     "value": "Splash Potion of Wind Charging"
+  },
+  {
+    "id": "potion.windCharged.tooltip",
+    "value": "Release a burst of wind after death"
   },
   {
     "id": "potion.wither",
@@ -34638,35 +34966,23 @@ export const Langs: Lang[] = [
   },
   {
     "id": "progressScreen.message.modifiedWorldWarning.1",
-    "value": "You're playing in a world with Add-Ons! This will add new features to your Minecraft world."
+    "value": "Resource packs replace default assets and change how Minecraft looks and sounds!"
   },
   {
     "id": "progressScreen.message.modifiedWorldWarning.2",
-    "value": "Don't stop with just one! You can load multiple Add-Ons onto a single world at once."
+    "value": "Behavior packs change how Minecraft works, from items and blocks to mobs and worlds!"
   },
   {
     "id": "progressScreen.message.modifiedWorldWarning.3",
-    "value": "Advanced Tip: A Resource Pack can change the textures of different blocks and entities."
+    "value": "Add-ons can add new blocks, items, or mobs to a world."
   },
   {
     "id": "progressScreen.message.modifiedWorldWarning.4",
-    "value": "Advanced Tip: A Behavior Pack can change how different items, entities, or blocks work."
+    "value": "You can add multiple add-ons onto a single world at once."
   },
   {
     "id": "progressScreen.message.modifiedWorldWarning.5",
-    "value": "Advanced Tip: An Add-On includes both a Behavior Pack and a Resource Pack. Make sure both packs are activated to ensure the Add-On works!"
-  },
-  {
-    "id": "progressScreen.message.modifiedWorldWarning.6",
-    "value": "Add-Ons add new blocks, items, or mobs to your worlds."
-  },
-  {
-    "id": "progressScreen.message.modifiedWorldWarning.7",
-    "value": "Worlds and Add-ons are complex! While some work great together, you might get funky results with others."
-  },
-  {
-    "id": "progressScreen.message.modifiedWorldWarning.8",
-    "value": "More Add-Ons mean more fun, but the game might take longer to load."
+    "value": "Worlds and add-ons are complex! While some work great together, you might get funky results with others."
   },
   {
     "id": "progressScreen.message.noUploadEndpoint",
@@ -36889,6 +37205,10 @@ export const Langs: Lang[] = [
     "value": "Now playing: %s"
   },
   {
+    "id": "record.playingNext",
+    "value": "Playing Next"
+  },
+  {
     "id": "resourcePack.available.add",
     "value": "Activate"
   },
@@ -39057,6 +39377,14 @@ export const Langs: Lang[] = [
     "value": "Old worlds"
   },
   {
+    "id": "storageManager.contentType.music",
+    "value": "Music"
+  },
+  {
+    "id": "storageManager.contentType.music.name",
+    "value": "Music"
+  },
+  {
     "id": "storageManager.contentType.resourcePack",
     "value": "Resource"
   },
@@ -39685,6 +40013,10 @@ export const Langs: Lang[] = [
     "value": "Download for free with a Microsoft account."
   },
   {
+    "id": "store.content.tryFree",
+    "value": "Try free"
+  },
+  {
     "id": "store.content.update",
     "value": "Update"
   },
@@ -40197,20 +40529,28 @@ export const Langs: Lang[] = [
     "value": "Gift"
   },
   {
-    "id": "store.gifting.limitReached.goBack",
+    "id": "store.gift.purchase.failed",
+    "value": "Unable to complete gifting. Click Learn More for more information."
+  },
+  {
+    "id": "store.gifting.sender.ineligible.genericMessage",
+    "value": "The Gift cannot be sent right now."
+  },
+  {
+    "id": "store.gifting.sender.ineligible.goBack",
     "value": "Go Back"
   },
   {
-    "id": "store.gifting.limitReached.learnMore",
+    "id": "store.gifting.sender.ineligible.learnMore",
     "value": "Learn More"
   },
   {
-    "id": "store.gifting.limitReached.message",
+    "id": "store.gifting.sender.ineligible.message",
     "value": "%s"
   },
   {
-    "id": "store.gifting.limitReached.title",
-    "value": "Gifting Limit Reached"
+    "id": "store.gifting.sender.ineligible.title",
+    "value": "Unable to Gift"
   },
   {
     "id": "store.giftPromo.day",
@@ -40890,27 +41230,19 @@ export const Langs: Lang[] = [
   },
   {
     "id": "store.progress.dialog.tooltip.1",
-    "value": "Check Marketplace daily for new content."
+    "value": "Add-ons can be used in new and existing worlds."
   },
   {
     "id": "store.progress.dialog.tooltip.2",
-    "value": "Find your previous purchases in your library."
+    "value": "Worlds, skins, add-ons, and texture packs change different parts of the Minecraft experience."
   },
   {
     "id": "store.progress.dialog.tooltip.3",
-    "value": "Check out our minecoin bundles - some come with bonus coins."
+    "value": "You can find all downloaded content in your library and dressing room."
   },
   {
     "id": "store.progress.dialog.tooltip.4",
-    "value": "Rating your purchase sends feedback to our content creators."
-  },
-  {
-    "id": "store.progress.dialog.tooltip.5",
-    "value": "Add-Ons can be used on both new and existing worlds."
-  },
-  {
-    "id": "store.progress.dialog.tooltip.6",
-    "value": "Try out all different types of content - worlds, skins, add-ons, textures."
+    "value": "The Marketplace is perfect for discovering Minecraft content creators!"
   },
   {
     "id": "store.progress.fetchingProducts",
@@ -41190,7 +41522,7 @@ export const Langs: Lang[] = [
   },
   {
     "id": "store.resourcePack.activateTexturePack",
-    "value": "Activate Texture Pack!"
+    "value": "Activate Pack!"
   },
   {
     "id": "store.resourcePack.leaveWorldToActivate",
@@ -41985,6 +42317,10 @@ export const Langs: Lang[] = [
     "value": "Invisible Blocks:"
   },
   {
+    "id": "structure_block.keep_structure_void",
+    "value": "Keep Structure Void:"
+  },
+  {
     "id": "structure_block.load",
     "value": "Load"
   },
@@ -42126,7 +42462,7 @@ export const Langs: Lang[] = [
   },
   {
     "id": "structure_block.waterlog_block",
-    "value": "Waterlog Blocks"
+    "value": "Waterlog Blocks:"
   },
   {
     "id": "subtitles.ambient.cave",
@@ -42225,6 +42561,10 @@ export const Langs: Lang[] = [
     "value": "Brewing Stand bubbles"
   },
   {
+    "id": "subtitles.block.brittle_ice.crack",
+    "value": "Brittle Ice cracks"
+  },
+  {
     "id": "subtitles.block.bubble_column.bubble_pop",
     "value": "Bubbles pop"
   },
@@ -42273,12 +42613,28 @@ export const Langs: Lang[] = [
     "value": "Leather armor gets cleaned"
   },
   {
+    "id": "subtitles.block.cauldron.clean_armor_generic",
+    "value": "Armor gets cleaned"
+  },
+  {
     "id": "subtitles.block.cauldron.clean_banner",
     "value": "Banner gets cleaned"
   },
   {
+    "id": "subtitles.block.cauldron.clean_shulker_box",
+    "value": "Shulker Box gets cleaned"
+  },
+  {
     "id": "subtitles.block.cauldron.dye_armor",
     "value": "Leather armor gets dyed"
+  },
+  {
+    "id": "subtitles.block.cauldron.dye_armor_generic",
+    "value": "Armor gets dyed"
+  },
+  {
+    "id": "subtitles.block.cauldron.dye_shulker_box",
+    "value": "Shulker Box gets dyed"
   },
   {
     "id": "subtitles.block.cauldron.fill_potion",
@@ -42493,6 +42849,14 @@ export const Langs: Lang[] = [
     "value": "Block breaking"
   },
   {
+    "id": "subtitles.block.generic.jump",
+    "value": "Jumping"
+  },
+  {
+    "id": "subtitles.block.generic.land",
+    "value": "Landing"
+  },
+  {
     "id": "subtitles.block.generic.place",
     "value": "Block placed"
   },
@@ -42511,6 +42875,14 @@ export const Langs: Lang[] = [
   {
     "id": "subtitles.block.honey_block.slide",
     "value": "Sliding down a honey block"
+  },
+  {
+    "id": "subtitles.block.ice_crystal.ambient",
+    "value": "Ice Crystal chimes"
+  },
+  {
+    "id": "subtitles.block.ice.ambient",
+    "value": "Ice resonates"
   },
   {
     "id": "subtitles.block.iron_trapdoor.close",
@@ -43597,6 +43969,10 @@ export const Langs: Lang[] = [
     "value": "Drowned gurgles"
   },
   {
+    "id": "subtitles.entity.drowned.converted_to_zombie",
+    "value": "Drowned converts to Zombie"
+  },
+  {
     "id": "subtitles.entity.drowned.death",
     "value": "Drowned dies"
   },
@@ -43853,6 +44229,26 @@ export const Langs: Lang[] = [
     "value": "Frog jumps"
   },
   {
+    "id": "subtitles.entity.frostbite.ambient",
+    "value": "Frostbite groans"
+  },
+  {
+    "id": "subtitles.entity.frostbite.converted_to_zombie",
+    "value": "Frostbite converts to Zombie"
+  },
+  {
+    "id": "subtitles.entity.frostbite.death",
+    "value": "Frostbite dies"
+  },
+  {
+    "id": "subtitles.entity.frostbite.hurt",
+    "value": "Frostbite hurts"
+  },
+  {
+    "id": "subtitles.entity.frostbite.shoot",
+    "value": "Frostbite throws"
+  },
+  {
     "id": "subtitles.entity.generic.big_fall",
     "value": "Something fell"
   },
@@ -43895,6 +44291,10 @@ export const Langs: Lang[] = [
   {
     "id": "subtitles.entity.generic.swim",
     "value": "Swimming"
+  },
+  {
+    "id": "subtitles.entity.generic.teleport",
+    "value": "Teleporting"
   },
   {
     "id": "subtitles.entity.generic.wind_burst",
@@ -44151,6 +44551,14 @@ export const Langs: Lang[] = [
   {
     "id": "subtitles.entity.husk.hurt",
     "value": "Husk hurts"
+  },
+  {
+    "id": "subtitles.entity.ice_ball.break",
+    "value": "Ice Ball hits"
+  },
+  {
+    "id": "subtitles.entity.ice_ball.throw",
+    "value": "Ice Ball flies"
   },
   {
     "id": "subtitles.entity.iron_golem.attack",
@@ -44495,6 +44903,10 @@ export const Langs: Lang[] = [
   {
     "id": "subtitles.entity.parrot.imitate.evoker",
     "value": "Parrot murmurs"
+  },
+  {
+    "id": "subtitles.entity.parrot.imitate.frostbite",
+    "value": "Parrot groans"
   },
   {
     "id": "subtitles.entity.parrot.imitate.ghast",
@@ -45079,6 +45491,10 @@ export const Langs: Lang[] = [
   {
     "id": "subtitles.entity.snow_golem.hurt",
     "value": "Snow Golem hurts"
+  },
+  {
+    "id": "subtitles.entity.snow_golem.shoot",
+    "value": "Snow Golem throws"
   },
   {
     "id": "subtitles.entity.snowball.throw",
@@ -45709,12 +46125,16 @@ export const Langs: Lang[] = [
     "value": "Zombie converts to Drowned"
   },
   {
+    "id": "subtitles.entity.zombie.converted_to_frostbite",
+    "value": "Zombie converts to Frostbite"
+  },
+  {
     "id": "subtitles.entity.zombie.death",
     "value": "Zombie dies"
   },
   {
     "id": "subtitles.entity.zombie.destroy_egg",
-    "value": "Turtle Egg stomped"
+    "value": "Turtle Egg is stomped"
   },
   {
     "id": "subtitles.entity.zombie.hurt",
@@ -46709,6 +47129,10 @@ export const Langs: Lang[] = [
     "value": "Bone Block"
   },
   {
+    "id": "tile.bone_meal.tooltip",
+    "value": "Fertilizer"
+  },
+  {
     "id": "tile.bookshelf.name",
     "value": "Bookshelf"
   },
@@ -46731,6 +47155,10 @@ export const Langs: Lang[] = [
   {
     "id": "tile.brick_stairs.name",
     "value": "Brick Stairs"
+  },
+  {
+    "id": "tile.brittle_ice.name",
+    "value": "Brittle Ice"
   },
   {
     "id": "tile.brown_candle_cake.name",
@@ -46811,6 +47239,26 @@ export const Langs: Lang[] = [
   {
     "id": "tile.cake.name",
     "value": "Cake"
+  },
+  {
+    "id": "tile.calcite_double_slab.name",
+    "value": "Calcite Double Slab"
+  },
+  {
+    "id": "tile.calcite_pillar.name",
+    "value": "Calcite Pillar"
+  },
+  {
+    "id": "tile.calcite_slab.name",
+    "value": "Calcite Slab"
+  },
+  {
+    "id": "tile.calcite_stairs.name",
+    "value": "Calcite Stairs"
+  },
+  {
+    "id": "tile.calcite_wall.name",
+    "value": "Calcite Wall"
   },
   {
     "id": "tile.calcite.name",
@@ -47061,12 +47509,20 @@ export const Langs: Lang[] = [
     "value": "Chiseled Nether Bricks"
   },
   {
+    "id": "tile.chiseled_packed_ice.name",
+    "value": "Chiseled Packed Ice"
+  },
+  {
     "id": "tile.chiseled_polished_blackstone.name",
     "value": "Chiseled Polished Blackstone"
   },
   {
     "id": "tile.chiseled_resin_bricks.name",
     "value": "Chiseled Resin Bricks"
+  },
+  {
+    "id": "tile.chiseled_soulshale.name",
+    "value": "Chiseled Soulshale"
   },
   {
     "id": "tile.chiseled_sulfur.name",
@@ -47399,6 +47855,10 @@ export const Langs: Lang[] = [
   {
     "id": "tile.copper_chest.name",
     "value": "Copper Chest"
+  },
+  {
+    "id": "tile.copper_chest.tooltip",
+    "value": "Storage & sorting"
   },
   {
     "id": "tile.copper_door.name",
@@ -48165,6 +48625,10 @@ export const Langs: Lang[] = [
     "value": "Ender Chest"
   },
   {
+    "id": "tile.ender_chest.tooltip",
+    "value": "Storage in every dimension"
+  },
+  {
     "id": "tile.enderChest.name",
     "value": "Ender Chest"
   },
@@ -48581,12 +49045,12 @@ export const Langs: Lang[] = [
     "value": "Heavy Weighted Pressure Plate"
   },
   {
-    "id": "tile.hoe.tooltip",
-    "value": "Farming"
-  },
-  {
     "id": "tile.honey_block.name",
     "value": "Honey Block"
+  },
+  {
+    "id": "tile.honey_block.tooltip",
+    "value": "Sticky"
   },
   {
     "id": "tile.honeycomb_block.name",
@@ -48605,8 +49069,16 @@ export const Langs: Lang[] = [
     "value": "Horn Coral Wall Fan"
   },
   {
+    "id": "tile.ice_crystal.name",
+    "value": "Ice Crystal"
+  },
+  {
     "id": "tile.ice.name",
     "value": "Ice"
+  },
+  {
+    "id": "tile.icicle.name",
+    "value": "Icicle"
   },
   {
     "id": "tile.infested_deepslate.name",
@@ -48915,6 +49387,10 @@ export const Langs: Lang[] = [
   {
     "id": "tile.lodestone.name",
     "value": "Lodestone"
+  },
+  {
+    "id": "tile.lodestone.tooltip",
+    "value": "Alter compasses"
   },
   {
     "id": "tile.lodestonecompass.tooltip",
@@ -49377,6 +49853,26 @@ export const Langs: Lang[] = [
     "value": "Oxidized Lightning Rod"
   },
   {
+    "id": "tile.packed_ice_brick_double_slab.name",
+    "value": "Packed Ice Brick Double Slab"
+  },
+  {
+    "id": "tile.packed_ice_brick_slab.name",
+    "value": "Packed Ice Brick Slab"
+  },
+  {
+    "id": "tile.packed_ice_brick_stairs.name",
+    "value": "Packed Ice Brick Stairs"
+  },
+  {
+    "id": "tile.packed_ice_brick_wall.name",
+    "value": "Packed Ice Brick Wall"
+  },
+  {
+    "id": "tile.packed_ice_bricks.name",
+    "value": "Packed Ice Bricks"
+  },
+  {
     "id": "tile.packed_ice.name",
     "value": "Packed Ice"
   },
@@ -49619,6 +50115,46 @@ export const Langs: Lang[] = [
   {
     "id": "tile.polished_blackstone.name",
     "value": "Polished Blackstone"
+  },
+  {
+    "id": "tile.polished_calcite_brick_double_slab.name",
+    "value": "Polished Calcite Brick Double Slab"
+  },
+  {
+    "id": "tile.polished_calcite_brick_slab.name",
+    "value": "Polished Calcite Brick Slab"
+  },
+  {
+    "id": "tile.polished_calcite_brick_stairs.name",
+    "value": "Polished Calcite Brick Stairs"
+  },
+  {
+    "id": "tile.polished_calcite_brick_wall.name",
+    "value": "Polished Calcite Brick Wall"
+  },
+  {
+    "id": "tile.polished_calcite_bricks.name",
+    "value": "Polished Calcite Bricks"
+  },
+  {
+    "id": "tile.polished_calcite_double_slab.name",
+    "value": "Polished Calcite Double Slab"
+  },
+  {
+    "id": "tile.polished_calcite_slab.name",
+    "value": "Polished Calcite Slab"
+  },
+  {
+    "id": "tile.polished_calcite_stairs.name",
+    "value": "Polished Calcite Stairs"
+  },
+  {
+    "id": "tile.polished_calcite_wall.name",
+    "value": "Polished Calcite Wall"
+  },
+  {
+    "id": "tile.polished_calcite.name",
+    "value": "Polished Calcite"
   },
   {
     "id": "tile.polished_cinnabar_double_slab.name",
@@ -50097,6 +50633,10 @@ export const Langs: Lang[] = [
     "value": "Reinforced Deepslate"
   },
   {
+    "id": "tile.repeater.tooltip",
+    "value": "Add signal delay"
+  },
+  {
     "id": "tile.repeating_command_block.name",
     "value": "Repeating Command Block"
   },
@@ -50325,6 +50865,10 @@ export const Langs: Lang[] = [
     "value": "Slime Block"
   },
   {
+    "id": "tile.slime.tooltip",
+    "value": "Bouncy"
+  },
+  {
     "id": "tile.small_amethyst_bud.name",
     "value": "Small Amethyst Bud"
   },
@@ -50373,6 +50917,26 @@ export const Langs: Lang[] = [
     "value": "Sniffer Egg"
   },
   {
+    "id": "tile.snow_brick_double_slab.name",
+    "value": "Snow Brick Double Slab"
+  },
+  {
+    "id": "tile.snow_brick_slab.name",
+    "value": "Snow Brick Slab"
+  },
+  {
+    "id": "tile.snow_brick_stairs.name",
+    "value": "Snow Brick Stairs"
+  },
+  {
+    "id": "tile.snow_brick_wall.name",
+    "value": "Snow Brick Wall"
+  },
+  {
+    "id": "tile.snow_bricks.name",
+    "value": "Snow Bricks"
+  },
+  {
     "id": "tile.snow_layer.name",
     "value": "Snow"
   },
@@ -50407,6 +50971,10 @@ export const Langs: Lang[] = [
   {
     "id": "tile.sponge.dry.name",
     "value": "Sponge"
+  },
+  {
+    "id": "tile.sponge.tooltip",
+    "value": "Absorbs water"
   },
   {
     "id": "tile.sponge.wet.name",
@@ -51131,6 +51699,10 @@ export const Langs: Lang[] = [
   {
     "id": "tile.torchflower.name",
     "value": "Torchflower"
+  },
+  {
+    "id": "tile.totem_of_undying.tooltip",
+    "value": "Prevents death"
   },
   {
     "id": "tile.trapdoor.name",
@@ -51917,6 +52489,10 @@ export const Langs: Lang[] = [
     "value": "Arrow of Fire Resistance"
   },
   {
+    "id": "tipped_arrow.effect.freezing",
+    "value": "Arrow of Freezing"
+  },
+  {
     "id": "tipped_arrow.effect.harm",
     "value": "Arrow of Harming"
   },
@@ -52222,47 +52798,23 @@ export const Langs: Lang[] = [
   },
   {
     "id": "tips.realms.1",
-    "value": "Take a screenshot using the In-Game menu."
-  },
-  {
-    "id": "tips.realms.10",
-    "value": "The Realm render distance can be adjusted in the Realm Hub."
-  },
-  {
-    "id": "tips.realms.11",
-    "value": "Realms Plus owners get access to new Marketplace Pass content every month!"
+    "value": "A Realm stays online, so friends can play even when its owner is away."
   },
   {
     "id": "tips.realms.2",
-    "value": "A Realm is always online, so you and your friends can play here whenever you want."
+    "value": "Use the story feed in Realms hub to share special moments in your joint world."
   },
   {
     "id": "tips.realms.3",
-    "value": "Keep up to date with what's going on in your Realm by checking the Story Feed in Realms Hub."
+    "value": "Check the timeline to see when friends have been active in the Realm."
   },
   {
     "id": "tips.realms.4",
-    "value": "Share your great moments with the other players on this Realm by adding a story to the Story Feed."
+    "value": "Realm owners can give trusted members admin permissions."
   },
   {
     "id": "tips.realms.5",
-    "value": "Check the Timeline in the Realms Hub to find out when others are playing."
-  },
-  {
-    "id": "tips.realms.6",
-    "value": "Access the Realms Hub from the game menu while playing on the Realm."
-  },
-  {
-    "id": "tips.realms.7",
-    "value": "Get to know your Realm's community on the Members tab in the Realms Hub."
-  },
-  {
-    "id": "tips.realms.8",
-    "value": "Use Realms Hub to get social, keep up with your friends' progress, and organize playtime."
-  },
-  {
-    "id": "tips.realms.9",
-    "value": "Realm owners can give trusted members Administrator permissions by editing their role."
+    "value": "The Realms hub is a great way to check progress and organize playtime!"
   },
   {
     "id": "title.oldgl1",
@@ -53031,6 +53583,18 @@ export const Langs: Lang[] = [
   {
     "id": "verification.nolicense.title",
     "value": "License Error"
+  },
+  {
+    "id": "websocket.button.accept",
+    "value": "I trust this server"
+  },
+  {
+    "id": "websocket.description",
+    "value": "You are about to connect to a server at %s which will allow it to run Minecraft commands as if it were you. Do you trust this server and want to continue?"
+  },
+  {
+    "id": "websocket.title",
+    "value": "Websocket Server Request"
   },
   {
     "id": "world_recovery.description",

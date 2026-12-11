@@ -753,6 +753,10 @@ export const Items: Item[] = [
     "max_damage": 0
   },
   {
+    "id": "minecraft:brittle_ice",
+    "max_damage": 0
+  },
+  {
     "id": "minecraft:brown_bundle",
     "max_damage": 0
   },
@@ -894,6 +898,22 @@ export const Items: Item[] = [
   },
   {
     "id": "minecraft:calcite",
+    "max_damage": 0
+  },
+  {
+    "id": "minecraft:calcite_pillar",
+    "max_damage": 0
+  },
+  {
+    "id": "minecraft:calcite_slab",
+    "max_damage": 0
+  },
+  {
+    "id": "minecraft:calcite_stairs",
+    "max_damage": 0
+  },
+  {
+    "id": "minecraft:calcite_wall",
     "max_damage": 0
   },
   {
@@ -1125,6 +1145,10 @@ export const Items: Item[] = [
     "max_damage": 0
   },
   {
+    "id": "minecraft:chiseled_packed_ice",
+    "max_damage": 0
+  },
+  {
     "id": "minecraft:chiseled_polished_blackstone",
     "max_damage": 0
   },
@@ -1142,6 +1166,10 @@ export const Items: Item[] = [
   },
   {
     "id": "minecraft:chiseled_sandstone",
+    "max_damage": 0
+  },
+  {
+    "id": "minecraft:chiseled_soulshale",
     "max_damage": 0
   },
   {
@@ -4181,6 +4209,10 @@ export const Items: Item[] = [
     "max_damage": 0
   },
   {
+    "id": "minecraft:music_disc_flurry",
+    "max_damage": 0
+  },
+  {
     "id": "minecraft:music_disc_lava_chicken",
     "max_damage": 0
   },
@@ -4625,6 +4657,22 @@ export const Items: Item[] = [
     "max_damage": 0
   },
   {
+    "id": "minecraft:packed_ice_brick_slab",
+    "max_damage": 0
+  },
+  {
+    "id": "minecraft:packed_ice_brick_stairs",
+    "max_damage": 0
+  },
+  {
+    "id": "minecraft:packed_ice_brick_wall",
+    "max_damage": 0
+  },
+  {
+    "id": "minecraft:packed_ice_bricks",
+    "max_damage": 0
+  },
+  {
     "id": "minecraft:packed_mud",
     "max_damage": 0
   },
@@ -4966,6 +5014,38 @@ export const Items: Item[] = [
   },
   {
     "id": "minecraft:polished_blackstone_wall",
+    "max_damage": 0
+  },
+  {
+    "id": "minecraft:polished_calcite",
+    "max_damage": 0
+  },
+  {
+    "id": "minecraft:polished_calcite_brick_slab",
+    "max_damage": 0
+  },
+  {
+    "id": "minecraft:polished_calcite_brick_stairs",
+    "max_damage": 0
+  },
+  {
+    "id": "minecraft:polished_calcite_brick_wall",
+    "max_damage": 0
+  },
+  {
+    "id": "minecraft:polished_calcite_bricks",
+    "max_damage": 0
+  },
+  {
+    "id": "minecraft:polished_calcite_slab",
+    "max_damage": 0
+  },
+  {
+    "id": "minecraft:polished_calcite_stairs",
+    "max_damage": 0
+  },
+  {
+    "id": "minecraft:polished_calcite_wall",
     "max_damage": 0
   },
   {
@@ -5918,6 +5998,22 @@ export const Items: Item[] = [
   },
   {
     "id": "minecraft:snow",
+    "max_damage": 0
+  },
+  {
+    "id": "minecraft:snow_brick_slab",
+    "max_damage": 0
+  },
+  {
+    "id": "minecraft:snow_brick_stairs",
+    "max_damage": 0
+  },
+  {
+    "id": "minecraft:snow_brick_wall",
+    "max_damage": 0
+  },
+  {
+    "id": "minecraft:snow_bricks",
     "max_damage": 0
   },
   {

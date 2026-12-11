@@ -926,6 +926,26 @@ export const Models: Model[] = [
     ]
   },
   {
+    "id": "geometry.frostbite",
+    "bones": [
+      "body",
+      "jacket",
+      "head",
+      "hat",
+      "rightArm",
+      "rightSleeve",
+      "rightItem",
+      "leftArm",
+      "leftSleeve",
+      "leftItem",
+      "rightLeg",
+      "rightPants",
+      "leftLeg",
+      "leftPants",
+      "waist"
+    ]
+  },
+  {
     "id": "geometry.ghast",
     "bones": [
       "body",
@@ -2968,6 +2988,18 @@ export const Models: Model[] = [
   {
     "id": "minecraft:geometry.full_block",
     "bones": []
+  },
+  {
+    "id": "minecraft:geometry.icicle_base",
+    "bones": [
+      "top",
+      "north",
+      "south",
+      "west",
+      "east",
+      "cross_1",
+      "cross_2"
+    ]
   },
   {
     "id": "minecraft:geometry.shelf_mushroom_large",

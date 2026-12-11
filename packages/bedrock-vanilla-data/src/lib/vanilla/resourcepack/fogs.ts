@@ -36,6 +36,7 @@ export const Fogs: string[] = [
   "minecraft:fog_frozen_river",
   "minecraft:fog_hell",
   "minecraft:fog_humid",
+  "minecraft:fog_ice_caves",
   "minecraft:fog_ice_mountains",
   "minecraft:fog_ice_plains",
   "minecraft:fog_ice_plains_spikes",

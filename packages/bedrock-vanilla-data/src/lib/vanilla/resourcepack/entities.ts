@@ -495,6 +495,48 @@ export const Entities: Entity[] = [
     ]
   },
   {
+    "id": "minecraft:frostbite",
+    "animations": [
+      "look_at_target_default",
+      "look_at_target_gliding",
+      "look_at_target_swimming",
+      "look_at_target_controller",
+      "move",
+      "move_controller",
+      "riding.body",
+      "riding.arms",
+      "riding.legs",
+      "riding_controller",
+      "holding",
+      "holding_controller",
+      "brandish_spear",
+      "brandish_spear_controller",
+      "charging",
+      "charging_controller",
+      "attack.rotations",
+      "attack_controller",
+      "frostbite_attack_controller",
+      "ranged_attack_rotations",
+      "sneaking",
+      "sneaking_controller",
+      "bob",
+      "bob_controller",
+      "damage_nearby_mobs",
+      "damage_nearby_mobs_controller",
+      "use_item_progress",
+      "use_item_progress_controller",
+      "arms_idle",
+      "baby_arms_idle",
+      "zombie_attack_bare_hand",
+      "baby_zombie_attack_bare_hand",
+      "swimming",
+      "swimming_controller",
+      "melee_spear_use",
+      "melee_spear_hold",
+      "melee_spear_controller"
+    ]
+  },
+  {
     "id": "minecraft:ghast",
     "animations": [
       "move",
@@ -585,6 +627,12 @@ export const Entities: Entity[] = [
       "use_item_progress",
       "zombie_attack_bare_hand",
       "zombie_swimming"
+    ]
+  },
+  {
+    "id": "minecraft:ice_ball",
+    "animations": [
+      "flying"
     ]
   },
   {
