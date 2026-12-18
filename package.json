@@ -24,7 +24,7 @@
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "@types/jest": "^30.0.0",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.12",
     "eslint": "^10.16.0",
     "eslint-plugin-jest": "^29.17.1",
     "jest": "^30.5.2",
@@ -33,7 +33,7 @@
     "ts-node": "^10.9.1",
     "typescript": "^6.0.3",
     "typescript-eslint": "^8.74.0",
-    "webpack-cli": "^7.2.3"
+    "webpack-cli": "^7.3.3"
   },
   "scripts": {
     "build": "npm run compile --workspaces",
