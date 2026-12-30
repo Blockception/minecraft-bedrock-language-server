@@ -53,11 +53,12 @@
   "devDependencies": {
     "@types/jest": "^30.0.0",
     "@types/node": "^26.6.12",
+    "@typescript/native": "npm:typescript@^7.1.2",
     "json-loader": "^0.5.7",
     "ts-jest": "^29.4.16",
     "ts-loader": "^9.6.2",
     "ts-node": "^10.9.2",
-    "typescript": "6.0.3",
+    "typescript": "npm:@typescript/typescript6@^6.0.2",
     "webpack": "^5.114.4",
     "webpack-cli": "^8.0.0"
   }
