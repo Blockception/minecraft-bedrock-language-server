@@ -35,7 +35,7 @@ This vscode plugin responds to the following settings/attributes:
 
 ## Configuring JSON schema validation
 
-JSON files are checked against the Minecraft JSON schemas by the language server. Which schema a file gets depends on its name and folder, see [JSON Validation](../Json%20Validation.md). Schema warnings use codes starting with `json.schema.`, such as `json.schema.unknown`. Turning off `json.schema` covers all of them.
+JSON files are checked against the Minecraft JSON schemas by the language server. Which schema a file gets depends on its name and folder, see [JSON Validation](../Json%20Validation.md). Schema warnings use codes that start with `json.schema`, such as `json.schema.missing_property`, see [the list of codes](https://github.com/Blockception/Minecraft-Error-Codes/blob/main/json/schema.md).
 
 ### Templating sources
 
@@ -72,6 +72,8 @@ schema.disable.**/behavior_pack/entities/**=true
 ```
 
 Glob patterns are matched against the full path of the file, so `**/` at the start matches any parent folder. A pattern can't contain `#` or `=`, because those start a comment or the value in `.mcattributes`.
+
+In `diagnostic.disable`, `mc-disable` and `mc-disable-next-line`, `json.schema` covers every schema warning. Use a full code to turn off only that kind, e.g. `diagnostic.disable.json.schema.missing_property=true`.
 
 Changes to `.mcattributes` and `.mcignore` take effect when the file is saved.
 

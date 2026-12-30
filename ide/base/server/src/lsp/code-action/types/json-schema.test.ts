@@ -14,7 +14,7 @@ function lines(uri: string): string[] {
   } as unknown as CodeActionBuilder;
   const range = { start: { line: 0, character: 0 }, end: { line: 0, character: 1 } };
 
-  jsonSchema(builder, { code: 'json.schema', message: '', range });
+  jsonSchema(builder, { code: 'json.schema.invalid_type', message: '', range });
   return out;
 }
 

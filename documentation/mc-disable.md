@@ -22,6 +22,8 @@ This works in JSON files too, for example to silence JSON schema warnings:
 }
 ```
 
+`json.schema` disables all of them. To disable one kind, use its [full code](https://github.com/Blockception/Minecraft-Error-Codes/blob/main/json/schema.md), such as `json.schema.missing_property`.
+
 You can disable multiple codes:
 - On separate lines
 - On the same line, separated by commas

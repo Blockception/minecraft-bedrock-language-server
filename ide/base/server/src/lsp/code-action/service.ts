@@ -9,6 +9,7 @@ import {
 } from 'vscode-languageserver';
 import { Context } from '../context/context';
 import { ExtensionContext } from '../extension';
+import { isSchemaCode } from '../json-schema/codes';
 import { IExtendedLogger } from '../logger/logger';
 import { BaseService } from '../services/base';
 import { CapabilityBuilder } from '../services/capabilities';
@@ -79,7 +80,8 @@ export class CodeActionService extends BaseService implements IService {
     if (builder.context.token.isCancellationRequested) return;
 
     attributes(builder, diag);
-    if (String(diag.code).startsWith('json.schema.')) jsonSchema(builder, diag);
+    // Returns, as the fuzzy matching below looks for identifiers, not for property names or values
+    if (isSchemaCode(diag.code)) return jsonSchema(builder, diag);
 
     const code = diag.code ?? '';
     if (typeof code === 'number') return;

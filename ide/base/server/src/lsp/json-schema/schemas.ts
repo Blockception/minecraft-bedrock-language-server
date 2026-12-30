@@ -5,6 +5,7 @@ import { fileURLToPath, pathToFileURL } from 'url';
 import { getLanguageService, LanguageService, SchemaConfiguration } from 'vscode-json-languageservice';
 import { Diagnostic, Hover, Position } from 'vscode-languageserver';
 import { TextDocument } from 'vscode-languageserver-textdocument';
+import { toSchemaDiagnostic } from './codes';
 
 /** The url under which the schema repository refers to its own schemas */
 const remoteRoot = 'https://raw.githubusercontent.com/Blockception/Minecraft-bedrock-json-schemas/main';
@@ -70,7 +71,7 @@ export class JsonSchemas {
     return (items as Diagnostic[])
       .filter((item) => !syntaxErrors.includes(key(item)))
       .filter((item) => typeof item.code !== 'number' || item.code < firstNonSchemaCode)
-      .map((item) => ({ ...item, code: `json.schema.${item.code ?? "unknown"}`, source: 'mc', codeDescription: { href: `https://github.com/Blockception/Minecraft-Error-Codes/blob/main/json/schema.md#code${item.code ?? "unknown"}` } }));
+      .map(toSchemaDiagnostic);
   }
 
   complete(document: TextDocument, position: Position) {
