@@ -28,6 +28,7 @@ updates:
       typescript:
         patterns:
           - "typescript"
+          - "@typescript/*"
           - "ts-node"
           - "tslib"
       eslint:

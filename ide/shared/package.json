@@ -29,7 +29,8 @@
     "clean": "tsc -b --clean ./tsconfig.json"
   },
   "devDependencies": {
-    "typescript": "6.0.3",
+    "@typescript/native": "npm:typescript@^7.1.2",
+    "typescript": "npm:@typescript/typescript6@^6.0.2",
     "@types/jest": "^30.0.0",
     "@types/node": "^26.6.12"
   }

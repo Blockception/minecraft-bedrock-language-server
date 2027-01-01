@@ -57,6 +57,7 @@
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "@types/node": "^26.6.12",
+    "@typescript/native": "npm:typescript@^7.1.2",
     "@vscode/vsce": "^4.1.1",
     "cpx2": "^9.1.1",
     "eslint": "^10.17.0",
@@ -64,7 +65,7 @@
     "globals": "^17.15.0",
     "ts-jest": "^29.4.16",
     "ts-loader": "^9.6.2",
-    "typescript": "6.0.3",
+    "typescript": "npm:@typescript/typescript6@^6.0.2",
     "typescript-eslint": "^8.77.0",
     "webpack": "^5.114.4",
     "webpack-cli": "^8.0.0"
