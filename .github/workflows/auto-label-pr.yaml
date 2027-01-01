@@ -16,4 +16,4 @@ jobs:
       # Area labels from changed files and change-type labels from the PR title,
       # configured in the autolabeler section of .github/release-drafter.yml
       - name: Label PR
-        uses: release-drafter/release-drafter/autolabeler@v7
+        uses: release-drafter/release-drafter/autolabeler@v8
